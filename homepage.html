@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Homepage</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Plus+Jakarta+Sans:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100">
+<div class="flex h-auto min-h-screen w-full flex-col">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-white/10 dark:border-white/10 px-4 sm:px-6 lg:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 4H34L44 24L24 44L4 24L14 4Z" stroke="currentColor" stroke-linejoin="round" stroke-width="4"></path><path d="M4 24H44" stroke="currentColor" stroke-linejoin="round" stroke-width="4"></path><path d="M34 4L24 44" stroke="currentColor" stroke-linejoin="round" stroke-width="4"></path><path d="M14 4L24 44" stroke="currentColor" stroke-linejoin="round" stroke-width="4"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Deals</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">New Arrivals</a>
+</nav>
+</div>
+<div class="flex flex-1 items-center justify-end gap-2 sm:gap-4">
+<label class="hidden sm:flex relative min-w-40 max-w-64">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400 dark:text-gray-500" data-icon="MagnifyingGlass" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="w-full rounded-lg border-none bg-black/20 dark:bg-white/5 h-10 pl-10 pr-4 text-sm text-gray-900 dark:text-white placeholder:text-gray-500 dark:placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-opacity-50" placeholder="Search" value=""/>
+</label>
+<div class="flex gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-black/20 dark:bg-white/5 text-gray-300 hover:bg-primary/20 hover:text-primary transition-colors">
+<div data-icon="ChatCircleDots" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.25a16,16,0,0,0,20.92,20.92L79.12,220.82A104,104,0,1,0,128,24Zm0,192a88.13,88.13,0,0,1-47.2-13.25a8,8,0,0,0-8.8-1.63L40,212,50.88,179.92a8,8,0,0,0-1.62-8.8A88,88,0,1,1,128,216ZM120,128a12,12,0,1,1-12-12A12,12,0,0,1,120,128Zm-44,0a12,12,0,1,1-12-12A12,12,0,0,1,76,128Zm88,0a12,12,0,1,1-12-12A12,12,0,0,1,164,128Z"></path>
+</svg>
+</div>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-black/20 dark:bg-white/5 text-gray-300 hover:bg-primary/20 hover:text-primary transition-colors">
+<div data-icon="ShoppingCart" data-size="20px" data-weight="regular">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path>
+</svg>
+</div>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDb--NrfmJm2m2kcuvNQAXGjf3vt45OvQDrsSQBzGiZ8KxdEPESf_yc8Ytegx7rSUTQEZWNo4oAZ_zonujETUUr1Ua86RU7pBfVJc33dBHVM0VcHpvU37S0rJIw6og2I70nUCTv81JSPMhr6pj1PLrx0d_o9coj8jKy5PFYlkQhG560Pi3Fg3tuQIuMelU2_LJszlGubPY09J0bVyjTc6fkdO0RU1Ge7q350Ye7d2xRLhawViQjG2j8nJc6GmEfzYf2M9yA79Gixg");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-6 lg:px-10 py-5">
+<div class="mx-auto max-w-6xl">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="relative flex min-h-[480px] w-full flex-col items-start justify-end overflow-hidden rounded-xl bg-cover bg-center p-6 @[480px]:p-10" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_iBc_3RsM99X7bnQ7Dn3nnsstviAguYDTiWqibZGbQvn4qodXzV0ul4Lg7fVomdSwboIiUEXAd5hVuuZ06daELZqvTangzlaKtW_76cm9Wy-V0OCi1VpQr2pUh32Hjnt0QXqpMECvqGnRUt3Jh3fQ2XFap2J4hVHbgnoWUHsl_XicIwUmZNh94w5oGO7XrtdkhDipybfr-I00vz89-4qaJfyg4NY4kkpPWvPZ5DU7Zfpj3iQiqCcKW75C0Tv1xuJlDfND9M6kkg");'>
+<div class="z-10 flex flex-col gap-4 text-left text-white">
+<h1 class="text-4xl font-extrabold tracking-tight @[480px]:text-5xl">Discover the Best Deals</h1>
+<p class="max-w-md text-base font-normal text-white/90 @[480px]:text-lg">
+                      Explore a wide range of products at unbeatable prices. Shop now and save big on your favorite items.
+                    </p>
+</div>
+<button class="z-10 mt-4 flex h-12 min-w-[84px] items-center justify-center rounded-lg bg-primary px-5 text-base font-bold text-white shadow-lg transition-transform hover:scale-105">
+<span class="truncate">Shop Now</span>
+</button>
+</div>
+</div>
+</div>
+<section class="py-12">
+<h2 class="px-4 pb-4 text-2xl font-bold tracking-tight">Featured Categories</h2>
+<div class="grid grid-cols-2 gap-4 p-4 sm:grid-cols-3 md:grid-cols-6">
+<a class="group flex flex-col gap-3 text-center" href="#">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBiTxihueaT-67H-YWPGSrn287Ohu8bMnt1YvoD64EA6JbReZiLPRCpiKQ8I_M-kIVsOTIaBaEjdCZTE_r20xwC9lP_Fj0ZsL6nPp4UlGwZqDr0wyK2_bG2XZQZXV8xvcwKDu7g7U2X_16NxZbQBx1Ta8iI55tFSo73iCC_NvjLQSoSLJLYDtNU2lSQhEz6Kzv8_2HI8ojOuc_QMCyogRbPL8vnonMI2meCrjny_hOL036AVSapiMHkcPSrpVP-GGGlXkgrZYhpwg");'></div>
+<p class="text-base font-medium">Fashion</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/fashion.html'">View Fashions</button>
+
+</a>
+<a class="group flex flex-col gap-3 text-center" href="#">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSPQU9kScFZYL0KLkd4pGyWN9y0V2IKyCfdEMBUeBvhWXG-kbDb6FuUyseQTc5EG-fFCRfNoa0XvnBioMAmkdTT2llI8Us8oxLAeVxfRCui636DpK03dX9a-I8OKkRQit4Vgee063jB6cyxEKdWOVGwjeb-JofzouJ16W7MbkJJMaBVWYBdGx4LjK6sY_E4heS-3ja3TYJQrjME8JMbylwg7BO3ZvFMyG19HkgdiQw6ITpRP2j_Z6E9dme8UPL9hUws9-OpU5lJA");'></div>
+<p class="text-base font-medium">Electronics</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/electronics.html'">View Electronics</button>
+</a>
+<a class="group flex flex-col gap-3 text-center" href="#">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEOdftwA9uK9tyI56rhzHFYjIn8nzTQ_pFa5Gt_EO1168ynxcNtP_HZuQTBpcPqvgoYjE-I7QWQMKJLiNPVFsedvIpA0DLQaNV_TMxSc1M2TbHpuEQWx1YrhSCXvTl92r2fB3rd-gLArt7Cj3DVF8nGpxPgqchn4o2a1Izw7QBkvNyNZenTR6uYgoZWqDSQBIzl_AXg2PBPrD0q0fCw2lCGjs0Sbbu1u9TK8HYlSP2E4mRWyddieusXAk5t0bu-7MYiJY0BzUkLg");'></div>
+<p class="text-base font-medium">Furniture</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/furnitures.html'">View Furniture</button>
+</a>
+<a class="group flex flex-col gap-3 text-center" href="#">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQdcGCB66Oxft18AMR1vlkmpJyjw9kjVBEUz3pt8nJTKK4Vzjkjp4cgyvV5EVjaHXZwWr7LVy_xMq9d8oKOL0-MU8NKV-vrqvdefOkjv9qv7NchSajO7im0nFLMuCQn2Q6sC1mJxi7lrHMG4OSwjf4IqF5TR_6CxOY4EpDB24sg_c4UMOukK5J9zFt5xOZxhe2W5a9P-Fi4XpR4LiHjBOSrk9boa4gLAbfPO0ePGUNpcOJ6Vyf2wi3fbJtyo3Ltau3Dp7YVGuK7A");'></div>
+<p class="text-base font-medium">Groceries</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/grocerries.html'">View Groceries</button>
+</a>
+<a class="group flex flex-col gap-3 text-center" href="#">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZbc8TG1NS-PXSJrgN7kIsQJCkceHaN7qGy62i54n973pcy4k6TK3uyXT8OfR__tK60DSUIHcEB3ff0nwalAN5BymUCCLXmf9Aoc4JlSD13ZoB-f6hmTAIrmu0xXEJbLTPSv8ded60JpcmcZbiBSi63x1BkFRpBrYlJb7ZFSV5j795J5f03CO09ZMK9d-jjsqtOVq4qw-IlPJL3_-ROciQRlWTtXvefL1EMAJfYk3AeQ8vK9n9j6QzB5g2CscTQlwS9HJLJgIKmA");'></div>
+<p class="text-base font-medium">Sports</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/sports.html'">View Sports</button>
+</a>
+<a class="group flex flex-col gap-3 text-center" href="#">
+<div class="w-full overflow-hidden rounded-xl bg-cover bg-center aspect-square transition-transform group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBV0y8fWG5oTsgRdAWg9dVaQqcJHPJrladlGJ-bXkk5T3ABcPHSy6JWvEXRrCazCjCJCz8NP0ErbleAqiGaNzIJHSBXqxmFJiZuhailMP541RfGl1XKbQJJXQQmYHv5HNFSpeTBeT6Rkn-TALX6Ygce3u-XgTX6ikChOk_9VIfW3R7Q4eN4jJ5zW8v9LnHrRXspISyqalvjoYNyAF4I8bSQ7cSakjdKun_kARGEypGxoJpDzIKwHLu1KhTiY44inHzha5MRKplXDg");'></div>
+<p class="text-base font-medium">Wellness</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/wellness.html'">View Wellness</button>
+</a>
+</div>
+</section>
+<section class="py-6">
+<h2 class="px-4 pb-4 text-2xl font-bold tracking-tight">Top Picks</h2>
+<div class="relative">
+<div class="flex gap-4 overflow-x-auto p-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex w-64 flex-shrink-0 flex-col gap-4 rounded-lg">
+<div class="w-full aspect-square overflow-hidden rounded-xl bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLzk_d_vE_Thq4BBV7A9WhKGKIXY-leLqIZh0JUJbZe2PQIZ1NOfp7pOWAcGCDQ8QhrWNW4WN5uoylohI8X7W7LRvoADxPNPfvwpHFsCrz1m24CPKKishEgldhLeN9NsunUgHgDCxevpqKaV0RW2brkpF_fY0C6NruxGcKhDsGxdSyYoVTJmAOb5UUCCNi-_fxCgk3SvW1ccR6JSCkUADJV5KShDbOrrWcB-rjODYSRxGpmRrRvBp6JIrTYAqNziD5LrlAUgpZfg");'></div>
+<div>
+<p class="font-semibold">Upgrade Your Kitchen</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Explore our range of kitchen appliances</p>
+</div>
+</div>
+<div class="flex w-64 flex-shrink-0 flex-col gap-4 rounded-lg">
+<div class="w-full aspect-square overflow-hidden rounded-xl bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD3eLTBQxwUAM8kJL2CSnysVF1wefhKu6SWhz0WP4YJJks6RztS_CBHcKEq6WoEHwwi6dFb4bDBxUnpzvtBkhVn3Gs0PbGvQzWjmzAeGgBZkpBg_1htNDqRRubZjHGm9Psrhlr8WrOmWqQbuGAbiRS55b0id2tnrzkuivXb-lhlkJ5WhEba3gcBcfYHBWEDbSsbsMQz420j2dOAlm_a10e-L-QTpY00Ley01n935ELPPVxPcJee6eIFRIAQifGwP6K93sj6IxufBw");'></div>
+<div>
+<p class="font-semibold">Revamp Your Living Room</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Find the perfect furniture for your home</p>
+</div>
+</div>
+<div class="flex w-64 flex-shrink-0 flex-col gap-4 rounded-lg">
+<div class="w-full aspect-square overflow-hidden rounded-xl bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1gPa6MeaEqXmnIgedHRbJUR4B0udGGXAWLfIxU7yrXHKkZ2ZwbwIsEJYFoqtz7h6dMa9wDlwmnCIppySTUoc6rQtt4DwxhgmixqWE08CQMxZL4WDcN6Q007LlelF6WgS1f0R75YU18Df5gHUaGbFyNtxatNOR2V1k5mFp7eyJzbzURg9_cnu3wEja0tlnLwRrfdr6E3MIY1S7ECZm2iCN2o6WGr5j5oUM0elD0w6WR8WkC3PJe00DrMnPbgNeFJsrZXOC20E_0A");'></div>
+<div>
+<p class="font-semibold">Stay in Style</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Discover the latest fashion trends</p>
+</div>
+</div>
+<div class="flex w-64 flex-shrink-0 flex-col gap-4 rounded-lg">
+<div class="w-full aspect-square overflow-hidden rounded-xl bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBh1V25TcEyCBLjIdSfOiM99Sjz2pxicNIoW9_wml0nls5qBlmBYMcmIKKxxglKoqRYX-lc8vDhpEQwcdLe4Ww_Qrs5FIfWAYXKut24gSJfase9LM9B0BTqBQwODUJ6GnSXUyMr5-hdFcKQTz_Qq9h7SvHyELGXbZIy-ruGzF7p74iRcw0tegRj0dDAItDiOHcCQZqZWt086c7yeP8mvoC9aans0HgrQwWpgNdj_Q9WHUGSZ4EcBHqSmqLMSBs2_vw9rY-FNdJiag");'></div>
+<div>
+<p class="font-semibold">Gadegets</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">Get the latest gadgets and electronics</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+</body></html>

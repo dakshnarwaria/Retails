@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Space+Grotesk:wght@400;500;700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Space Grotesk"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#374151] dark:text-[#E5E7EB]">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-white/10 dark:border-white/10 px-10 py-4">
+<div class="flex items-center gap-4 text-white">
+<svg class="h-8 w-8 text-primary" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 1.5L22.5 12L12 22.5L1.5 12L12 1.5ZM18 10.5H6L12 4.5L18 10.5Z"></path>
+</svg>
+<h2 class="text-xl font-bold tracking-tight text-black dark:text-white">AI Chatbot</h2>
+</div>
+<div class="flex flex-1 items-center justify-end gap-8">
+<nav class="hidden items-center gap-9 md:flex">
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors" href="#">Chat</a>
+<a class="text-sm font-medium text-black dark:text-white" href="#">Customer Journey</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors" href="#">Settings</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWoGTGiDxHAuwjnClPrEX9hcPO52NuSYfM3B_pn2T5h-GZy5PQ4EPpTzte4Jc7jhoAagMKeN1VN9tO3wyvQkGwslHQvXnZg-hoSE2hq5vWRAiEt4_6P_PwgUyw97rLOLQPkmyYOwhiqUjCJDRXb84-cWp2wdJnt8svN2TO51IyCj7Ib31ssFSbD4Fq8dDJh1BWPiOO7RjbxgP0b8sYssHpn_Wb8fhNYBWvDIcECVMAL_1QIu5NM-9rCAHDCuf0Knp1qr9-6XSCxYA");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-4xl space-y-12">
+<h1 class="text-4xl font-bold tracking-tighter text-black dark:text-white">Customer Journey</h1>
+<div class="space-y-8">
+<div class="relative grid grid-cols-[auto_1fr] items-start gap-x-6">
+<div class="flex flex-col items-center self-stretch">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">person_add</span>
+</div>
+<div class="w-px flex-grow bg-primary/20"></div>
+</div>
+<div class="pb-8">
+<p class="font-semibold text-black dark:text-white">Account Created</p>
+<p class="text-sm text-black/60 dark:text-white/60">July 15, 2023</p>
+</div>
+<div class="flex flex-col items-center self-stretch">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<div class="w-px flex-grow bg-primary/20"></div>
+</div>
+<div class="pb-8">
+<p class="font-semibold text-black dark:text-white">First Purchase</p>
+<p class="text-sm text-black/60 dark:text-white/60">August 20, 2023</p>
+</div>
+<div class="flex flex-col items-center self-stretch">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div class="w-px flex-grow bg-primary/20"></div>
+</div>
+<div class="pb-8">
+<p class="font-semibold text-black dark:text-white">Loyalty Program Enrollment</p>
+<p class="text-sm text-black/60 dark:text-white/60">September 5, 2023</p>
+</div>
+<div class="flex flex-col items-center self-stretch">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">group_add</span>
+</div>
+<div class="w-px flex-grow bg-primary/20"></div>
+</div>
+<div class="pb-8">
+<p class="font-semibold text-black dark:text-white">Referral Program Participation</p>
+<p class="text-sm text-black/60 dark:text-white/60">October 12, 2023</p>
+</div>
+<div class="flex flex-col items-center self-stretch">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">cake</span>
+</div>
+</div>
+<div>
+<p class="font-semibold text-black dark:text-white">Anniversary Celebration</p>
+<p class="text-sm text-black/60 dark:text-white/60">November 28, 2023</p>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="text-2xl font-bold tracking-tight text-black dark:text-white">Recommended Products</h2>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-4 rounded-lg bg-white/5 p-4 dark:bg-white/5">
+<div class="aspect-square w-full rounded bg-white/10 dark:bg-white/10"></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Hydrating Serum</p>
+<p class="text-sm text-black/60 dark:text-white/60">For radiant skin</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg bg-white/5 p-4 dark:bg-white/5">
+<div class="aspect-square w-full rounded bg-white/10 dark:bg-white/10"></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Volumizing Shampoo</p>
+<p class="text-sm text-black/60 dark:text-white/60">For thicker hair</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg bg-white/5 p-4 dark:bg-white/5">
+<div class="aspect-square w-full rounded bg-white/10 dark:bg-white/10"></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Long-Lasting Lipstick</p>
+<p class="text-sm text-black/60 dark:text-white/60">For a bold look</p>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="text-2xl font-bold tracking-tight text-black dark:text-white">Loyalty Program Status</h2>
+<div class="rounded-lg bg-white/5 p-6 dark:bg-white/5">
+<div class="flex items-center justify-between gap-6">
+<p class="font-medium text-black dark:text-white">Loyalty Points</p>
+<p class="font-semibold text-primary">75%</p>
+</div>
+<div class="mt-3 h-2 rounded-full bg-primary/20">
+<div class="h-2 rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="text-2xl font-bold tracking-tight text-black dark:text-white">Promotions &amp; Coupons</h2>
+<div class="space-y-4">
+<div class="flex items-center gap-6 rounded-lg bg-white/5 p-4 dark:bg-white/5">
+<div class="flex-1">
+<p class="font-bold text-black dark:text-white">Exclusive Offer</p>
+<p class="text-sm text-black/60 dark:text-white/60">Get 20% off on your next purchase</p>
+</div>
+<div class="aspect-video w-32 rounded-lg bg-white/10 dark:bg-white/10"></div>
+</div>
+<div class="flex items-center gap-6 rounded-lg bg-white/5 p-4 dark:bg-white/5">
+<div class="flex-1">
+<p class="font-bold text-black dark:text-white">Free Shipping</p>
+<p class="text-sm text-black/60 dark:text-white/60">Enjoy free shipping on orders over $50</p>
+</div>
+<div class="aspect-video w-32 rounded-lg bg-white/10 dark:bg-white/10"></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

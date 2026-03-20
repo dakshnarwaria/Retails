@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea2a2a",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<title>Furniture</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-4">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-4xl">chair</span>
+<h2 class="text-xl font-bold tracking-tight text-black dark:text-white">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Beauty</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-black/50 dark:text-white/50">search</span>
+<input class="w-full min-w-0 flex-1 rounded-lg border border-primary/20 dark:border-primary/30 bg-transparent py-2 pl-10 pr-4 text-sm text-black dark:text-white placeholder:text-black/50 dark:placeholder:text-white/50 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Search" value=""/>
+</label>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg border border-primary/20 dark:border-primary/30 text-black/70 dark:text-white/70 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg border border-primary/20 dark:border-primary/30 text-black/70 dark:text-white/70 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQ7dpTbrV4gGTRhv-azgQJb8Oig4Pn9rs1cLFY-Gauyfs7FBB0aU5VNBsRGf-SRsYwtjWHOTPvXrKRdWd8DwdUTGuu1vBCey3aUbQhFowcO8jTyeAFXZ7Aef8DNhomuOByEb1UyNzwENBRGkEXsGOJNDYpW47yk_al-Y0pKPjchL7acma4Nb6sxtVfW8V--EYO2IMiGsEgey_hLA5-NRnI8s8HGF-iSza6sCNvj1FsgS_fpGaGYCQSE2K1iCLhnYeLKK_FL01eyQ");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center p-4 sm:p-6 md:p-10">
+<div class="w-full max-w-7xl">
+<div class="mb-8">
+<h1 class="text-4xl font-bold tracking-tighter text-black dark:text-white sm:text-5xl">Furniture Collection</h1>
+<p class="mt-2 text-lg text-black/70 dark:text-white/70">Discover our curated selection of modern and elegant furniture.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group relative flex flex-col overflow-hidden rounded-lg shadow-lg transition-shadow hover:shadow-xl">
+<div class="absolute inset-0 z-10 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkZcA8ehihX4bCilCaHi0vDhIvZkYaFbrPDMiVBpVAQUQ9mIs4NoTZl8Q602ZftKbm-oA0WzrcTaZt-uNU8DW1XHWFi9jWADUdI9BW84E933vaB7sPbjaWdAdkoigFx2DORjb5i_6lETs8NO3nfQk0gNCyezNIAznxhyABVO66jtIP46zehMOb8H4ThbRSxZ1pbCdsUf3Pb_7cjm8SBpUg2jnIMdCJzDEKiRYD9iuyYyUN9rMUSDU1PD3HeEeyYmYi-E_TZPvTVw");'></div>
+<div class="absolute bottom-0 left-0 z-20 p-6">
+<div class="flex items-center gap-3">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary backdrop-blur-sm">
+<span class="material-symbols-outlined text-3xl">dresser</span>
+</div>
+<h3 class="text-2xl font-semibold text-white">Cupboards</h3>
+</div>
+<button onclick="window.location.href='http://127.0.0.1:5500/cupbords.html'">View Cupboards</button>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-lg shadow-lg transition-shadow hover:shadow-xl">
+<div class="absolute inset-0 z-10 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpJI5_EP0G0esztmfLQJ_got4oV_Us9Bhe4MY-V8JXoL3Bg8Jrk5fMZIbDhmpvEtsF8mWEuWHe65dLlrsaNAPPm3YHaiVDiySRP6ipwfygbfLz8caUK_LnZjl1DSICYQ82nEmWmNM1Txj7VBXDhn9Rg0dojFzgzDLmO7_cLKO7lOgdHHKYUM2J4OScN8NA2l3PRlbF7wxheML-i8awqQThwQPmymQfZeDE_lvCwKvX720jAwwYEyOyTqEsAirOFBySn8Bz5apcGA");'></div>
+<div class="absolute bottom-0 left-0 z-20 p-6">
+<div class="flex items-center gap-3">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary backdrop-blur-sm">
+<span class="material-symbols-outlined text-3xl">table_restaurant</span>
+</div>
+<h3 class="text-2xl font-semibold text-white">Tables</h3>
+</div>
+<button onclick="window.location.href='http://127.0.0.1:5500/tables.html'">View Tables</button>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-lg shadow-lg transition-shadow hover:shadow-xl">
+<div class="absolute inset-0 z-10 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANOwul-y_-U_jlO1t7tFLX64ULVF9ihju5TWpd88OqVrSLh-z68G6So4UwwNkCSNNj0o1EL38XDX4o5YVfGoqTCdObcaHsgtT2otqEbCsz-v8UrwCrPFaJCYDfQueOSs4NPS841vtYCr9wrjS7WHDH4IJHbqJUroOlkZ1MOOxvHkESge1NDuG3SvAqDKT_ZeEZHqyFFyk8aU2GDgslxUDNX48uzg0tk_Qmfc0KnuUutUmBliiHQW22qRpcxxZkC_CeeO4pNPQj5A");'></div>
+<div class="absolute bottom-0 left-0 z-20 p-6">
+<div class="flex items-center gap-3">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary backdrop-blur-sm">
+<span class="material-symbols-outlined text-3xl">chair</span>
+</div>
+<h3 class="text-2xl font-semibold text-white">Sofas</h3>
+</div>
+<button onclick="window.location.href='http://127.0.0.1:5500/sofas.html'">View Sofas</button>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-lg shadow-lg transition-shadow hover:shadow-xl">
+<div class="absolute inset-0 z-10 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="h-80 w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAffz0xCKQyNATSHDgCk8db6hKMyKEdr_OMlzz7vvW6tVlrPOG8IH-ZZ6kS3TWCdRnIOJ1pcd4PK_6nPp96nyJoxwVrzYImTk0zAS3CpNAhVMdHap4wsCHdvwe1HftSADC35MPpZZXftch08H1flWvElhPqQi-ptJP7zmHsZoMbDICzGHPKGlrMazZAcIXMDil2iGptQuBg-yOL-AmMTMVgPCQlNcOgqSM7bSGIrqsE0slQramimNDVU2L6oZNLlTlZ6g6qPQyvBw");'></div>
+<div class="absolute bottom-0 left-0 z-20 p-6">
+<div class="flex items-center gap-3">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary backdrop-blur-sm">
+<span class="material-symbols-outlined text-3xl">display_settings</span>
+</div>
+<h3 class="text-2xl font-semibold text-white">Showcases</h3>
+</div>
+<button onclick="window.location.href='http://127.0.0.1:5500/showcase.html'">Showcases</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

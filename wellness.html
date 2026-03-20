@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wellness</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Lexend"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-20 border-b border-gray-200/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-3 text-gray-900 dark:text-white" href="#">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold">Birla Retails</h2>
+</a>
+<nav class="hidden items-center gap-6 lg:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">New Arrivals</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Featured</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Accessories</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Beauty</a>
+<a class="text-sm font-bold text-primary" href="#">Wellness</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"> search </span>
+<input class="form-input w-full min-w-40 max-w-xs rounded-lg border-gray-200/10 bg-gray-500/10 py-2 pl-10 pr-4 text-sm text-gray-900 placeholder:text-gray-500 focus:border-primary focus:ring-primary dark:bg-gray-500/10 dark:text-white dark:placeholder:text-gray-400" placeholder="Search products..." type="search"/>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-500/10 hover:text-primary dark:text-gray-300 dark:hover:bg-gray-500/10 dark:hover:text-primary">
+<span class="material-symbols-outlined"> favorite </span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-500/10 hover:text-primary dark:text-gray-300 dark:hover:bg-gray-500/10 dark:hover:text-primary">
+<span class="material-symbols-outlined"> shopping_bag </span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaPvQ_yjjcMk5z_ibWHSLuCFaKDb9hfpcDVMWcBu9XhAyahgRjYMncnZy20rB_17F1_c5datlf_xG4KFV60Wm_wn3YKfp_h_RcK8g7zCL6kWTQU9LHTcw1jcW_rPt_3bCEVfvaZRKe3yp8xeZJWBlw1caxhZmIVantgvNYwT20TT0ycp-l0O2MuTj6HlPDjtHsFsp1OV0alITJmt_pach_ODTN6VPQm-2E-cKNLQqQeivSwOCNI19ufddBF0nAFTM2bto6OUhVCg");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
+<div class="mb-8">
+<h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">Wellness Products</h1>
+<p class="mt-2 text-lg text-gray-600 dark:text-gray-400">Discover our range of health and wellness products.</p>
+</div>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzQzFc_wlcWIYRKIty6QmhCzM762P9RoXdJ0dvcV15JVKEBM53RwGacz7_4-PZ64HTesC719-NAqgUPo18j1E_Hz_1jxOk3xUgpA34_3xsmUVEBZ-EkZTqu6UYxOovBpEddUd4ACF0JVGric-Xnx2mNIwNRwwpBr7pWf-RzIfREIAdvfrzlxwntRscqFfBp_tCYe_uffUL99vYfbZ2Pt7Uva4t6vJE2YJdni89MVtwyzmwUvgWvLLJzqt_E-3rE1rp63h2oTWonA");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-xl font-bold text-white">Generic Medicines</h3>
+<p class="mt-1 text-sm text-yellow-300">Shop Now →</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/generic%20medicines.html'">View Medicines</button>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDHvx0PzxIRV2l0hex3ivTSfE_A3aGLQqinnYVIdE-kcb6MegqrDACJwxds7-AdfS1rg9a3S6J8AoMCh9PCTiLGQz-WIxFVJY0rfdNtgZ59XKoMW3o-cTXrJmnIuEA7CF2eg-nObXBoSM4O3UoAA-iONNlMitWZMSertArZ1MfLv-tPOEdUr08f0H3c35smBg4_fZr4Iri6MxrRQph4iNGxMrQDpCMY9QKcU25265YA4TZrY4ZsLDocMV1_OMfFin1i3TD7STVI4g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-xl font-bold text-white">Diapers</h3>
+<p class="mt-1 text-sm text-orange-400">Shop Now →</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/diapers.html'">View Diapers</button>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDcnz5thQzJwcRUTqhSELdGt4XZsSlgnl-pA0uEdF0fXVlVCElbchr1_1tz4u9wvtBX9GiZR4EjCYpC7Mdw2ZRi-INRH4pzo89HNlWsG_w_8NQIHQgE98A30ufssTHVKJdY0rcszRb_oQOlzZSOKfSv2sp_r-XFLGHMrniJjUp04tn1bThzWFLQfuk73xRLHAP_MlwTdHSqla1dQn4qKeSrBWJXBte3PbpqVmDTVHuUg8S-zE_EswbovtKpwAv-6d2EQh45A4ZeA");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-xl font-bold text-white">Ayurveda</h3>
+<p class="mt-1 text-sm text-primary">Shop Now →</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/ayurveda.html'">View Ayurvedic Medicines</button>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAlCEuoIAn2IKJZesz5dUKeKHpfV5Gm0iS7FHKjepjpyd9DeNuz9V_X6hnZs2VNDqY6ajjOES5GHk-GEetpJgkuRJqHXZNFS6H2ZS8Gl_Ty-oxDr_cmZeqcVvwl55MASn2jX4BillwD62SdqqLD0jXtpanBQeimz7qmpfuBG-vLJpnhVomfP0-60L4eZ5ZLqROGsHxzrA3Av7z94yQQvKBliKY2hRvGcupQscIlbq59u3kTMrTRipegs1Q5Lb7j9hrEFbvfDEBJLQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-xl font-bold text-white">Homeopathy</h3>
+<p class="mt-1 text-sm text-yellow-300">Shop Now →</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/homeopathy.html'">View Homeopathy Medicines</button>
+</div>
+</a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

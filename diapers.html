@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Lexend%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Diapers</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              "display": ["Lexend"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200/10 dark:border-gray-800/20">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-primary">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Wellness</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Beauty</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:block">
+<label class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined">search</span>
+</span>
+<input class="form-input w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-gray-700 bg-background-light/50 dark:bg-background-dark/50 h-10 placeholder:text-gray-400 dark:placeholder:text-gray-500 pl-10 pr-4 text-sm" placeholder="Search" value=""/>
+</label>
+</div>
+<button class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="relative p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-0 right-0 block h-2 w-2 rounded-full bg-primary ring-2 ring-background-light dark:ring-background-dark"></span>
+</button>
+<div class="w-10 h-10 bg-center bg-no-repeat aspect-square bg-cover rounded-full border-2 border-primary/50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCicVq7_E4MkcizJGWPPhn-UCZmzvnVH5jDKmu0r3aeVRsKop1_dX8LriT4461pXJBAieVkbnVMjJ825Np031xjhlFno6qUysW4Ow5Yvjsbx9_2P63TySatTGVkTuWfmlPKIU2fnQg-9FbMcmB91-DZhAL_W3LIBatNmxQkLm8xxH4UnyUVl9A57KVOZK37dlBEPtB0GswfKrkDRowsq53mMkZ5jY-XwPy8vCLNdc3uaMrowSSC1ComP1wqRjNCW4IOif1YzTtgSA");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-7xl mx-auto">
+<div class="mb-8">
+<nav class="text-sm font-medium text-gray-500 dark:text-gray-400">
+<a class="hover:text-primary transition-colors" href="#">Wellness</a>
+<span class="mx-2">/</span>
+<span class="text-gray-800 dark:text-white">Diapers</span>
+</nav>
+</div>
+<div class="mb-8">
+<h1 class="text-4xl font-bold text-gray-900 dark:text-white mb-2">Diapers</h1>
+<p class="text-gray-600 dark:text-gray-300 max-w-2xl">
+              Explore our selection of diapers, designed for comfort and protection. Find the perfect fit for your little one with various sizes and quantities available.
+            </p>
+</div>
+<div class="flex flex-wrap items-center gap-4 mb-8">
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800/50 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700/50 transition-colors">
+              Size <span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800/50 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700/50 transition-colors">
+              Quantity <span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800/50 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700/50 transition-colors">
+              Brand <span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800/50 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700/50 transition-colors">
+              Price <span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<div class="ml-auto flex items-center gap-2">
+<span class="text-sm text-gray-500 dark:text-gray-400">Sort by:</span>
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800/50 transition-colors">
+                Popularity <span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDniFyv9rqVv7D0kakaiTeo73S6VUhPKzipoGbb40XtAiqFpKexUEbJ53nQWalixeICUBIXqGmuHa74gI4RRiKkQnWgg2ZaR7Svsw1HS9v2dEP-WRyrbJ9g5HSh9kFryR0RRYtwCume2iTdddGMnkXjZcw91Zm8fc6cTXXqgo1gD-ln7Xw4CuXoa-kqzJ8Nogfw-1Ic5ATqkpt7ZeOpku2MOFzHDA3aMXJ9_4447v6_Tdbyzolq1HLiZNlJijT4ODw1Z-3XgMgvuA");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 3 (16-28 lbs) - 120 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4bvYtiyR1_oHds7h0MR-MlLSWzQTlqXkw4k7n51CpAkZ_XSRuzHFfU3zxKu8TF07j9DeK4rnPVPOhPGjLio0UFgDkdqohUjmXKr9AXpx1_rMa1fZWFwxd4JUb276vrNSP-r4lUdE19a-hxD7rAEfmCaO6K8V9V5ra8Oig8KueaZlZPwp-IzO6n1TiThub7CizYb0Pww1C2cwZIf1D3SzaEKLb69SYLJfqWJKYVDLfWNQqkEl9D5CuZ487cvW-Sk4KSv40ycua7Q");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 4 (22-37 lbs) - 108 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZMz7NDnLz6VqDcz7ej63i-P_N0YxlAJIqpUSII-CnJN7wvSt0xWUF-TI7rC-m8tI5c8SBHgjFt2KQmLYoCImg2N-JbHv1rCzgFkwO36Cu2Wn5z406z2Tss7YMYH8ik4EvccWeuzgRtMp30viCbJ_ACA4XzUpk-Jt10u6QeAswpIYS0KgnTN3mfGiod9fKePkfG-WUyGWG2ADXHPUtrO8MHcunaFhjM2tAmo7Nz_pFarP8Xuilk2RtxK9TwtR30jMhuylKc8cNbQ");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 5 (27+ lbs) - 92 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALuF9Yn1PeOZMCrYoggoj7BzEyhNs9U3m0Jgcm5fid7BoMgOYrmgIfJ-Wi3sgT6_JQpXn5ykagt7WM4U528SOvG2ixT3P6SNu8HK2jez9LxIrYdliV5PK5kSdepmv-myqwld3BQTrDCrREm9hBavwRJnZEQJTNOGHW3SagL6foVYu-dlcY3IOZW2MD2DDDC-lD6t1EoxNYuqosHl-j76uFlxDXjR_RgDG9VG0mc-zLbO0bH0QFVwaKnuMhtw41gqlfM8A22sJoOg");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 6 (35+ lbs) - 80 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuConiN2G-zv0HSUgqxPFBaM23bH6AtcNiYUtiVmXf8LsBLWZOPerG_UIsVBbYXyXHfJDPcUWy5CTHSiiKWZzcbM3y69xNdRs9PQEjSe_SXsBYNLj9rvZhDXUDK_cO7rI-gvwvlvy7U1hznWEyNTN689z8GqLuCpCrFmfaWdlQk839JK6xQEwab2W__FiZozzjfpldfztHVuyulvLQnrOWg1s24WvM_2yr5WsKDAXgg3gYcy_uNy4pYSNE0yoo-1BLcIXIG6dWoyMQ");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 7 (41+ lbs) - 72 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGa_9tAzo_6FjI0RBNUCsS7t02e1vecevfPc-2YYmVAjRy3CNEbT-Tk2ABrdQL49AhXpMub6QmHdNgVlsnmVo240HDJUkuppD65CGt3Lx_K_4GidtHzQI9MIRC8hiE7vs8cbwgrisP-XWZfP4o-O7-DEDX5VPfk9fDunmYa8vc2rCqXk-bkO_Zsc2iKKvUcwVF6Km5ytnN21Sb59WPGe5LVKaW5LLt2DjM-bkF-hyBG5t2EYo8eptDGfQy3KYhRCCfqzAVX4nVLg");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 1 (Up to 10 lbs) - 240 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full bg-cover bg-center rounded-lg overflow-hidden mb-4 bg-gray-200 dark:bg-gray-800" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD_8sS94xHNCBQpi4ev9YdwbFsphN8Zf5h16fgasiIYsVwzIXkmiN99i2bNKKSIG2QwWQJdl8xaHJv16QIuWDYmmxKesA5j6S8qEUhW0igE13oXQFp2Of1j6z6MtcOw2Sa2jDv5oYeouqSWgr2Hgpu5oWOB4Kll9ww5FXOyrirHsPs4eDorxxtnSW-0jmtL5ERHBA5X-fHfYNjl0lyuOOr7EIj0HJXIM2qod5WEMWlIS-ysG7RUcSy-M7CKR6NrjeVTz21x0osC9A");'>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-primary text-white rounded-lg px-4 py-2 text-sm font-bold">Add to Cart</button>
+</div>
+</div>
+<h3 class="text-base font-medium text-gray-800 dark:text-gray-100 flex-grow">EcoPants Size 2 (12-18 lbs) - 198 Count</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">$49.99</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

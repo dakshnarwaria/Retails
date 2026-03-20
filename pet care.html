@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Pet Care</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              "display": ["Work Sans"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200 dark:border-gray-800 px-10 py-4">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-2 text-gray-900 dark:text-white">
+<span class="material-symbols-outlined text-primary text-3xl">pets</span>
+<h2 class="text-2xl font-bold">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium text-primary" href="#">Sale</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Brands</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">search</span>
+<input class="form-input w-full min-w-0 flex-1 resize-none overflow-hidden rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 py-2 pl-10 pr-4 text-sm font-normal placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:border-primary focus:ring-primary" placeholder="Search" value=""/>
+</div>
+<div class="flex gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">favorite</span>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">shopping_bag</span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKn7bvrJWve__RRBu2zYfUiMvpUZpcSDDatZ0rzG_ys63j3cvzxHqj3d0brrn1DJOJSSl9c1cK-BWmpON7GmIRwi79h8oUCjTZ4sBnoZtUoSRpSTRE1ytno0KzLVGTEfhyP6PkySUuvea1efWDFW7Mp66VshhZIiS8FPvTDRo-hQpk6zeEJ4GVbAI07D5cNb3ceMdDhMWQQKzP-27H6eJ0MEpB6xQ6aDIf5VOfotnokDMl4xQICQlitQ_X8ikeEO4nHJyx2Y8iBA");'></div>
+</div>
+</header>
+<main class="container mx-auto flex-1 px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex flex-col gap-8">
+<div class="space-y-4">
+<div class="text-sm text-gray-500 dark:text-gray-400">
+<a class="hover:text-primary" href="#">Groceries</a>
+<span>/</span>
+<span class="font-medium text-gray-800 dark:text-gray-200">Petcare</span>
+</div>
+<div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+<div class="space-y-2">
+<h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">Petcare</h1>
+<p class="text-gray-600 dark:text-gray-300">
+                    Spoil your furry friends with our curated selection of petcare essentials. From nutritious food to fun toys, we have everything to keep your pets happy and healthy.
+                  </p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-2 rounded-lg bg-gray-100 dark:bg-gray-800 px-4 py-2 text-sm font-medium hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-base">filter_list</span>
+                    Filter
+                  </button>
+<button class="flex items-center gap-2 rounded-lg bg-gray-100 dark:bg-gray-800 px-4 py-2 text-sm font-medium hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-base">swap_vert</span>
+                    Sort
+                  </button>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<button class="rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary transition-colors hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30">Food</button>
+<button class="rounded-full bg-gray-100 dark:bg-gray-800 px-4 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-300 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700">Toys</button>
+<button class="rounded-full bg-gray-100 dark:bg-gray-800 px-4 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-300 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700">Grooming</button>
+<button class="rounded-full bg-gray-100 dark:bg-gray-800 px-4 py-1.5 text-sm font-medium text-gray-700 dark:text-gray-300 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700">Accessories</button>
+</div>
+<div>
+<h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white mb-6">Featured Products</h2>
+<div class="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-700">
+<img alt="Dog Food" class="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeVyS9BHwCfXOrm_qqKd67T3dtXSne78QQhi1jOePaYfhryr9OfUsnYRZH8bQDhp3joYDlegeLmhUf9F86YXPrKbH_S-gEqJ3-CRF8_HRgUxcsIpyFh6PLegt0AVwGi8cLVmd7m3fcDWJdzAiLnvTT2_OfHERkb2kK5zmgHIUPNjVKI-AbjhaEkTQirZx1InrFLZWG-EvFO56Y7mBdKILtqp4q3Ct0vcIFlcz3bvNyKEH0GuXQjgpfjWAKMl3M6KgE2S2nwDUrJQ"/>
+</div>
+<div class="mt-4 flex flex-col">
+<h3 class="text-base font-semibold text-gray-900 dark:text-white">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                        NutriBites Premium Dog Food
+                      </a>
+</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">High-protein formula for active dogs</p>
+</div>
+<p class="mt-2 text-lg font-bold text-primary">$29.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-700">
+<img alt="Cat Toys" class="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2ncD0BWF-w4qV5bdPVn27pU-6gj41ff1EQp0MBdh8W0y30J5U0K_uf9CEp7vjSlpyffh0LW7fgEgRGoVGVRMC1s3PLEsYRdrsJiExuE6xV8TGgJujrBU_GLK-fU5KVMy-NGULFCAqUHqGXEtaqKj4D_DAOgGbmM09yYMNW1VR5Ns4bS09dkQ5G6iTC21t00tHmYAU03kShUGFOjWnpnnktzWbzBX4U6XWKUP9_3jXKFE90X_8yYnFTsYCq2XkJK5Z4ycjlw_Xpg"/>
+</div>
+<div class="mt-4 flex flex-col">
+<h3 class="text-base font-semibold text-gray-900 dark:text-white">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                        Purrfect Playtime Cat Toys
+                      </a>
+</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Interactive toys to keep cats entertained</p>
+</div>
+<p class="mt-2 text-lg font-bold text-primary">$19.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-700">
+<img alt="Pet Shampoo" class="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDZ_abFJ4S685QvfRUCDwjG7I13VgAhbsV0PUh0j0BVStVtf_c6nk-hEZ2YEgE7EbxYiST6XXP6Xq8cGgVsEtVbkpgWc9TotK5MNjiDIC9ZIv0YMtcV4sZXio9xwFDpslzGUTzunjvpxgrhF6VLuu3u28f6XCbjkxXiJpJEoZN7ETGXv1jwDyZupEj68tUAZDQMC4NS6Ok0k3wKkcDQRvTSLPrccFd63bnDOC3MGGt2WwaOAF5_R2kss-tTkJWZY5Z77eK3HB3iA"/>
+</div>
+<div class="mt-4 flex flex-col">
+<h3 class="text-base font-semibold text-gray-900 dark:text-white">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                        Groom &amp; Glow Pet Shampoo
+                      </a>
+</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Gentle shampoo for a shiny coat</p>
+</div>
+<p class="mt-2 text-lg font-bold text-primary">$14.99</p>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-700">
+<img alt="Pet Bed" class="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi6GA1LsaZRIcrNdlSN-ZrTCAe_KggTpSVyBtnTFmE3Yj7dsTBNLoThzbNYRWra8yjklq_RouHhv9wAbUfbrEk9YoC2pBNLwJ1bF3HFdrTbVezjCzilSDWbmoD1v29jmCK626-fuSDvRqW44lCq1I4J8OsdTNW3XlGikBd2RtwBJ2IgYnwQBefqbgzeIoAb7NDadMYh3pGk1AJ1WbCJf_qooB5xP5AjR2_Cpb91yc0u5aihGi2rV5JM67wPpkaKZk-C2IbbIH-bg"/>
+</div>
+<div class="mt-4 flex flex-col">
+<h3 class="text-base font-semibold text-gray-900 dark:text-white">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                        Cozy Critter Comfort Bed
+                      </a>
+</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Plush bed for ultimate pet relaxation</p>
+</div>
+<p class="mt-2 text-lg font-bold text-primary">$49.99</p>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white mb-6">All Products</h2>
+<div class="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-800">
+<table class="min-w-full divide-y divide-gray-200 dark:divide-gray-800">
+<thead class="bg-gray-50 dark:bg-gray-800/50">
+<tr>
+<th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-gray-900 dark:text-white sm:pl-6" scope="col">Product</th>
+<th class="hidden px-3 py-3.5 text-left text-sm font-semibold text-gray-900 dark:text-white lg:table-cell" scope="col">Description</th>
+<th class="hidden px-3 py-3.5 text-left text-sm font-semibold text-gray-900 dark:text-white sm:table-cell" scope="col">Price</th>
+<th class="relative py-3.5 pl-3 pr-4 sm:pr-6" scope="col"><span class="sr-only">Action</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200 dark:divide-gray-700 bg-background-light dark:bg-background-dark">
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm sm:pl-6">
+<div class="flex items-center">
+<div class="h-11 w-11 flex-shrink-0">
+<img alt="" class="h-11 w-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWEJ1pU_aqzsB20YbliqbTw9I7Bspl5QfNT9MgSRUDKOebYCso2pUUvoCuOJBwpMP0mzTc6Kh_b1PuAMgECxktbzX7YHo38QypTXxEvVl4dcJrswU1-UzDHiLmo_FeIyFagUP3JZOA5eRxzUbqY44A0LvzCFeesidH2wLhvlP1PAFO-DpeFg4Hfn9A2R0qKtLUrUb0KdC_WKq3CMYTo8D_w9VaoK2hMID_CzioPBt7b43W_ThN2K9DsEpTN_IAi30vJs8Y9_-fmg"/>
+</div>
+<div class="ml-4">
+<div class="font-medium text-gray-900 dark:text-white">NutriBites Premium Dog Food</div>
+</div>
+</div>
+</td>
+<td class="hidden px-3 py-4 text-sm text-gray-500 dark:text-gray-400 lg:table-cell">High-protein formula for active dogs</td>
+<td class="hidden whitespace-nowrap px-3 py-4 text-sm text-gray-500 dark:text-gray-400 sm:table-cell">$29.99</td>
+<td class="whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-primary/80">Add to Cart</button>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm sm:pl-6">
+<div class="flex items-center">
+<div class="h-11 w-11 flex-shrink-0">
+<img alt="" class="h-11 w-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Cl1S7d7d1yLgZEtbH65NtrUo9DO7fzAJ4fWKy_wOmNtwhItSfJ49hq8br1tCHdUxkGwuEnSGSG8oau7CEoxQ9BFi5GsLfNYGZm0s0uiEQCPJMGnji8oqSDqUjk-HAy2_bCR7aykl_yCfp2WqfqDoqs_pQlTlCGzUJ5fRlk6r0E48jZiRT3ysTSguB_rzuIVO0l_8QcN4Gw3QemjGLdMfrAmskikp2D0TD7-ZRTTqmTORs0uZ5v27SiRLdBZTKlgyGPe9oG5mAw"/>
+</div>
+<div class="ml-4">
+<div class="font-medium text-gray-900 dark:text-white">Purrfect Playtime Cat Toys</div>
+</div>
+</div>
+</td>
+<td class="hidden px-3 py-4 text-sm text-gray-500 dark:text-gray-400 lg:table-cell">Interactive toys to keep cats entertained</td>
+<td class="hidden whitespace-nowrap px-3 py-4 text-sm text-gray-500 dark:text-gray-400 sm:table-cell">$19.99</td>
+<td class="whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-primary/80">Add to Cart</button>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm sm:pl-6">
+<div class="flex items-center">
+<div class="h-11 w-11 flex-shrink-0">
+<img alt="" class="h-11 w-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA74thgJ1b24qgJaKbg8ZFZkZZMzgOwTVJIGu1aYcuLEj6UzYzyriZMyjrZNaekHM9sb8kEpefu6mwyFTFc--m2T7neS_OE1h0ZBM78_qWEpBhjY80vsl5LXvAEMZyHm66kBJCqXUBxJqCfUnVlScACgHz0UUJ_1egDP0Zu5tdS1OkfSUMMadSHBmhfBqSmzSRKILeiIgSRIbuJjzTA3JK6DSqnoyeO65daLd9USZzCOm5Q0zI847TO7HJlejUHW2-Lk4SLxdqf6A"/>
+</div>
+<div class="ml-4">
+<div class="font-medium text-gray-900 dark:text-white">Groom &amp; Glow Pet Shampoo</div>
+</div>
+</div>
+</td>
+<td class="hidden px-3 py-4 text-sm text-gray-500 dark:text-gray-400 lg:table-cell">Gentle shampoo for a shiny coat</td>
+<td class="hidden whitespace-nowrap px-3 py-4 text-sm text-gray-500 dark:text-gray-400 sm:table-cell">$14.99</td>
+<td class="whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-primary/80">Add to Cart</button>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm sm:pl-6">
+<div class="flex items-center">
+<div class="h-11 w-11 flex-shrink-0">
+<img alt="" class="h-11 w-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_YsAWEz0f8rh1mGZruvDmCu21OSDk90945wqcJlk4qsfT5UYaXkcNO6Ra4gF5ZM9ibEI-OangWCU7YMaWnNcIfGk4Zf-le_Ny2RcWART3oLWdLHRh32kxIro0cXAAT8JcBa4vs38szwowFyrp8qm7qkvF5EV4YVxcXXKsXtBkCfg1AyBOeHFTXAMdEGqNLNv-OmV0BYnytwlPnQJrwha8rKgzSDxwXXwLirCNv3oCj0w5Z6_fM7RGqLsn7ZdI5nE--pyHkJCvEg"/>
+</div>
+<div class="ml-4">
+<div class="font-medium text-gray-900 dark:text-white">Cozy Critter Comfort Bed</div>
+</div>
+</div>
+</td>
+<td class="hidden px-3 py-4 text-sm text-gray-500 dark:text-gray-400 lg:table-cell">Plush bed for ultimate pet relaxation</td>
+<td class="hidden whitespace-nowrap px-3 py-4 text-sm text-gray-500 dark:text-gray-400 sm:table-cell">$49.99</td>
+<td class="whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-primary/80">Add to Cart</button>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm sm:pl-6">
+<div class="flex items-center">
+<div class="h-11 w-11 flex-shrink-0">
+<img alt="" class="h-11 w-11 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJn8PhIrOYPnUVcbd-ibt1TzDg0y_AZGHLZ-Y1ob6wbwnscCKQVLdDFqnHSsXe-3D319HCwxq_1cQlOjWDGOAPejRp56N3vF2dI5azK-H-HSY9c5It3BAAmfZiEbSSU-YS0ulEWcj_goRZ_0qTAB-2taIoqVUmZ60y4_CtoJ-zuQAp17qtpoCsXraWRcmdjCD-wmb6V7zjweEpiWiGZmmftrx_2UkfetISiKqGvw9rJdG0AjHRoy3J727x3BrBXk_gQU-s9YRXSA"/>
+</div>
+<div class="ml-4">
+<div class="font-medium text-gray-900 dark:text-white">Adventure Pup Leash</div>
+</div>
+</div>
+</td>
+<td class="hidden px-3 py-4 text-sm text-gray-500 dark:text-gray-400 lg:table-cell">Durable leash for outdoor adventures</td>
+<td class="hidden whitespace-nowrap px-3 py-4 text-sm text-gray-500 dark:text-gray-400 sm:table-cell">$12.99</td>
+<td class="whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-primary/80">Add to Cart</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center justify-between gap-6 md:flex-row">
+<div class="flex flex-wrap justify-center gap-x-6 gap-y-2 md:order-2">
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400" href="#">About</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400" href="#">Contact</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400" href="#">FAQ</a>
+<a class="text-sm text-gray-500 hover:text-primary dark:text-gray-400" href="#">Privacy Policy</a>
+</div>
+<div class="flex justify-center space-x-6 md:order-3">
+<a class="text-gray-400 hover:text-gray-500 dark:hover:text-gray-300" href="#">
+<span class="sr-only">Twitter</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-gray-500 dark:hover:text-gray-300" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.013-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363-.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zM12 8.118c-2.148 0-3.882 1.734-3.882 3.882s1.734 3.882 3.882 3.882 3.882-1.734 3.882-3.882S14.148 8.118 12 8.118zm0 6.162c-1.246 0-2.26-1.014-2.26-2.26s1.014-2.26 2.26-2.26 2.26 1.014 2.26 2.26-1.014 2.26-2.26 2.26zM18.802 6.118a1.44 1.44 0 100-2.88 1.44 1.44 0 000 2.88z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-gray-500 dark:hover:text-gray-300" href="#">
+<span class="sr-only">Facebook</span>
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+<p class="text-center text-xs text-gray-500 md:order-1 md:mt-0">© 2025 Birla Enterprises. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

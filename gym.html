@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gym</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a2a",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Lexend"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-black/10 dark:border-white/10">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl"> Birla Retails </span>
+<h2 class="text-xl font-bold"></h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary" href="#">New Arrivals</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Men</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Women</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Accessories</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500"> search </span>
+<input class="pl-10 pr-4 py-2 w-48 bg-gray-100 dark:bg-black/20 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:bg-background-light dark:focus:bg-background-dark" placeholder="Search products..." type="search"/>
+</div>
+<button class="p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined"> favorite_border </span>
+</button>
+<button class="p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined"> shopping_bag </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtyWCMn-FLtk8nSiTkKcjLSURFHJre9XjYfmTD-WzsYeHYGtyWir-UQAcdOeBzcr4XebVSbHboT-PhoklFfnVyV1-26GixeM2RUW8_9DEREZpH24jUTgau7I6fLKTgkxV6P2MJp8TYd9MAJf6Irxyv22hSXAIkkI28fn99MzzuuGwc-cGihwy1iWUCwJ1i0_CQAji0Tt5U_T_PRnENJcCZ9-hfoIuSBcjD1RH8hHs6uOYTN-ZlAYOAMf7hUbSHWz1pZdoUlxk6xQ");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="mb-6">
+<nav aria-label="Breadcrumb">
+<ol class="flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary" href="#">Sports</a></li>
+<li><span class="material-symbols-outlined text-sm">chevron_right</span></li>
+<li><span class="font-medium text-gray-700 dark:text-gray-200">Gym Equipments</span></li>
+</ol>
+</nav>
+<h1 class="text-4xl font-extrabold mt-2 tracking-tight text-gray-900 dark:text-white">Gym Equipments</h1>
+</div>
+<div class="flex flex-col lg:flex-row gap-8">
+<aside class="w-full lg:w-64">
+<div class="sticky top-8">
+<h2 class="text-lg font-semibold mb-4">Filters</h2>
+<div class="space-y-4">
+<div>
+<h3 class="font-medium mb-2">Category</h3>
+<div class="space-y-1">
+<a class="block text-sm text-primary font-semibold" href="#">All</a>
+<a class="block text-sm hover:text-primary" href="#">Equipment</a>
+<a class="block text-sm hover:text-primary" href="#">Accessories</a>
+<a class="block text-sm hover:text-primary" href="#">Clothing</a>
+</div>
+</div>
+<div>
+<h3 class="font-medium mb-2">Price</h3>
+<input class="w-full h-2 bg-gray-200 dark:bg-gray-700 rounded-lg appearance-none cursor-pointer [&amp;::-webkit-slider-thumb]:bg-primary" max="500" min="0" type="range"/>
+<div class="flex justify-between text-sm mt-1">
+<span>$0</span>
+<span>$500+</span>
+</div>
+</div>
+<div>
+<h3 class="font-medium mb-2">Color</h3>
+<div class="flex flex-wrap gap-2">
+<button class="size-6 rounded-full bg-black border-2 border-primary"></button>
+<button class="size-6 rounded-full bg-red-600"></button>
+<button class="size-6 rounded-full bg-blue-600"></button>
+<button class="size-6 rounded-full bg-gray-400"></button>
+<button class="size-6 rounded-full bg-white border"></button>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-4">
+<p class="text-sm text-gray-500 dark:text-gray-400">Showing 1-12 of 100+ products</p>
+<div class="flex items-center gap-2">
+<select class="form-select bg-background-light dark:bg-background-dark border-gray-300 dark:border-gray-700 rounded text-sm focus:ring-primary focus:border-primary">
+<option>Sort by relevance</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Newest</option>
+</select>
+<div class="flex items-center border border-gray-300 dark:border-gray-700 rounded">
+<button class="p-2 bg-primary/10 dark:bg-primary/20"><span class="material-symbols-outlined">grid_view</span></button>
+<button class="p-2"><span class="material-symbols-outlined text-gray-500">view_list</span></button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Adjustable Dumbbell Set" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVJ6_pbFyA5nREn5qEs-xv95NftsZvWgC8z3stwTCzMm9VujULph-BqHg-O15BYJamc0NBBOP6pNQpr8-CmbDrHRpmGQMmO0zyW2ZzwOBGVT3hZmunF6teVZBtG4UF6b92NP83FllfXqC5_RIx8fNAgYWmVyG3cORKAtczzj3SYnATRZIinue5A0RA4jC03oqO68nfogQJdXtvbvQBNjt3otpBFXEc2EhZNdYtKrvFXXb89LKknA4ZX9RJNL_vBxKsRJM9tfN4cQ"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Adjustable Dumbbell Set</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">24kg, Black</p>
+</div>
+<p class="text-sm font-semibold">$120.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Resistance Band Set" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFZrQdjjWWW1nXXTPa77-hK0fFfYdAIS-2dJL-BJNx6nh8j3O325-tDU3IPoBEeryl1sAtgIjB9LRXRfz0N6Re7LQAshDuVyCkRj40uBd1gNVZDDgcZ-FqAuMWzPSDhvL3eWhBun64DqSzeU_2bshHHePbJRXe75_9fOwIlXSyXdSqwcToY4HhOpjIb668k9AN_96dF0MrS2gXbL38EHx94OpkKET4RohACCyIwZVuBKNxRv-jm-GxVZauIx6FZ_7hPsX0QuXLvw"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Resistance Band Set</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">5 Bands, Multi-color</p>
+</div>
+<p class="text-sm font-semibold">$25.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Yoga Mat" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSlN0XKC4H9mEdXiOh8Nxipy6Iyl4EpbP7qE1pJUsorEYfbn_KEzhgu8CGvncM_4dQMOd1_bA5aDNYVKU9eN4DYULp_ykkCyYtBu53ErH7PZ5lXtIycoNWmqe4yveTu1aotW-Fj67Hpo0pClNNrVnwZctSXyBrmaIDIpY7_8BjYG1vs_XoD1A6WVezoXOQHg27xuAwaleDDHtfqLGjScIiOu6nB9NoFAArNlmZGZIIy61sU7QEO4ggWnZbuTZcYfIoySIFxjJ9HA"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Yoga Mat</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">6mm, Black</p>
+</div>
+<p class="text-sm font-semibold">$30.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Gym Towel" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfivusUc53bYnBPEuNmxtsV9AO_6JncEGwp1Auup3YDrbSTTLQNAIbq9jTPas4yG88wKt5ZKHlF_nY0WGB1wE-dfloy4XIEH9zQQd1Z4nSFrLD8nd8xioOMchtAy92n_OUvZNAvyjjihF1PFgjCt8Nk59a62SLaMLvQkFGrDQ4k_qByC4culonmwijhg7EwYk0jB2C8SwcnIvL_cSAKDociI05V-ASKZPzNaTBljRzciahJ0I7li8vCOrIrJMXPU2bscl-RV915Q"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Gym Towel</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Quick-Dry, Black</p>
+</div>
+<p class="text-sm font-semibold">$15.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Water Bottle" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8hFBBMErJG8Lh0zBSLv8fD8CPLNs003B1S736tSIqEsBQBRjJzUx4ltZtpF_d-NVu_0z6qFA1tn_XnrtFZtqwAfGsc4K_gQ1DSK4wjySaidHBavl-3Q3RjAuwPkTqem9pG_iaYj4pt87OWQUUNA8_TIArOW2687cnKcUVACSObYUNhagdhlStYnAWKEaLRaWPFouDNP5ZqI0iChrQEyKqc3lw154GWwpm-xWscpTnZ6cyHWugn8rhIzmECrdnKB2dKmIfewYWwg"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Water Bottle</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">750ml, Black</p>
+</div>
+<p class="text-sm font-semibold">$20.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Workout Gloves" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV1MJghFBep_IRJ7g4NtwZEidZb9OZvHZj82117U_Oy3s8VGiw0Uadu6Cl-p0gtspJen5vduSYPzquuv3XhXO8OMEttsnwtjS-hDA7e6jhYfkPXIURhF7H_N_yQzQ_JfoypSgS6NOk38B-No1fXM8YejGbIks4ZJBXZB8ynV7X-u7rXzu4t6Gr8JGgwVF0VGtxlbzB9B6gwZ0qtYUjcHmAtGw2Rh9Tvt0gYJaUYK6M2ix75zTHvzenJNRtpv-yb8VeR0mKXKDiQw"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Workout Gloves</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Full Finger, Black</p>
+</div>
+<p class="text-sm font-semibold">$22.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Jump Rope" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiNU9fAcDwT8ZwtBnrHobq7wAjLM3Ve60b-V6L785G6YT1-2Pf5PAvK4FHlQ4otqhptr4szlt5aPxq9yWTM0s46IQepdiQW4lie1ua0_IInuj4C9jHhuhCSyFyaveZfuTSN8xL_7VqylRt3VgGK9ytuQQ6VHyMpb9wobm-uVIGHgD4YwWPQU1uuIFg6gzhe8q5WGObn6AfE_vpGjXC8wdPTsSEfCDmaOszbW_Ml-G_gc_sjoUCIwDWkDIiZROjdsPG7igUnKYAsQ"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Jump Rope</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Adjustable, Black</p>
+</div>
+<p class="text-sm font-semibold">$12.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Foam Roller" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNHx2GTCPSgQ88HVhddXU2WanTMg2PjXjneDn7PXIEvP6yGIRXwPk7d78XNuN6XYsZ0wqGbnNItnI_-c0mcdNeKQGyctJlDDho0eJVDDFKSKdxssd2rvWcWzhJz4bALlu_uM4dLVaOuWD5GV2kz88XaLJXiUGMKmNB0-ywiczLhVJSu6lMlwvdX008vyFL9rvpmNcHkaC2w3F_ee5L51sI8BjZTP6W7aLp2mGFmLgWtRRVitCJ-c719U5Z_zWrFE3L6F48lWIwkg"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Foam Roller</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">High Density, Black</p>
+</div>
+<p class="text-sm font-semibold">$28.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Weightlifting Belt" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT93bgUdRlfXVkI82Gw93nCY0b8nTm0DVrzSDUrhm9Lm81tuGJOUeMvxpiUTxIGHqhUwn6D-WcMz3SLdi-xDXUllsFAIPi5mNHxffvF-80jqWISQejoG6BkoacTCDyagPEPaxAaS3MCDiNJL3eXtSCGTJgNWPH_Vqg4p24z1jHgFQMdB54LT_jAXVWdXgu9VI_Yi0_nFkhCU4FqMj3TkhzWiqmkaK2-Bs5M5oPXYfldUFB4UCvC6HI1ntvEroWPcI9B82GRXUB6A"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Weightlifting Belt</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Leather, Black</p>
+</div>
+<p class="text-sm font-semibold">$35.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Gym Bag" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDovKT64YIyaaLp8ZDIoY_WPcSL6jIkaK--yquBUkH5Cj2mvZ_TobUYJKEyZNpZsEL87ne9pEXMbDR6eogT5bYT2sOvpWy6tJombxpKM3GCvQNhPdZKi_LOPjEbrA37ufftmFQSPyrq2wCCfHZZ5TYuCU2GUSY-sUCd-uzeXZeX0vzvyHZ6XTT4pqlMrTxJy1Z1EiA9vQaoZ8rJaMawpLH7X-kkQ4HFGKuXG22jsnHP1w-4cFjZpn2RF17KGB4IGWmgB1SOEsCt7A"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Gym Bag</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Large, Black</p>
+</div>
+<p class="text-sm font-semibold">$50.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Headband" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXbvgaa4B_1eYqGfZsnV4J9O5NSDrSSFSL3QBrowTvKcJRS-UCN2nCUzhUNd6oVROC5glb2_GLGf4bcJINOEYAr2Na9WwqsWnPERWAZOUT9A5ppjhtrVYrzaW8TPkZvxu-XEh0VBuQcLu-rms8eHUEAIS8qZx1tpbw5yzeKx5QmOM6nC7L_cVxMYza7Nrvj0a4VzHCMxtGWSrHzI4AR-68fM-hll1fB5HDCBVQ185TAHC1H5IDirOcCq-Li3NwZlTRPjJ5lAiP2w"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Headband</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Moisture-Wicking, Black</p>
+</div>
+<p class="text-sm font-semibold">$8.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+<div class="group relative">
+<div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-200 dark:bg-gray-800">
+<img alt="Ankle Weights" class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdBnHYcfnIv7H7HNcttHU2jE7ZlGo72ASCebRfSgbVy3Visr6QjVAVXj6Q9AaXXJfBrK2bSlpHT8LLkT6CHWkWvxa6YE3j-htcW4t11K6cpt_kzrl5XFtQUquiLcDejlXruHkHrqpMS4uF1rLyszmywk1zkZOH5Bwk2YP2VKGbs_n-PHZGwW7os5idsPaV1OJmmjQl6iVDEQtDR_gdUJ8QJhm2wE-WHSKp9aoaZCXU27auJsASqc5qckdyJ4buH-aYQ3THYNDwmQ"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm font-medium"><a href="#">Ankle Weights</a></h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">2kg, Black</p>
+</div>
+<p class="text-sm font-semibold">$18.00</p>
+</div>
+<button class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                    Add to Cart
+                  </button>
+</div>
+</div>
+<nav aria-label="Pagination" class="mt-8 flex justify-center">
+<ul class="flex items-center -space-x-px h-10 text-sm">
+<li>
+<a class="flex items-center justify-center px-4 h-10 ms-0 leading-tight text-gray-500 bg-background-light border border-e-0 border-gray-300 rounded-s-lg hover:bg-gray-100 hover:text-gray-700 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white" href="#"><span class="sr-only">Previous</span>
+<span class="material-symbols-outlined">chevron_left</span>
+</a>
+</li>
+<li>
+<a aria-current="page" class="z-10 flex items-center justify-center px-4 h-10 leading-tight text-white bg-primary border border-primary hover:bg-primary/90" href="#">1</a>
+</li>
+<li>
+<a class="flex items-center justify-center px-4 h-10 leading-tight text-gray-500 bg-background-light border border-gray-300 hover:bg-gray-100 hover:text-gray-700 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white" href="#">2</a>
+</li>
+<li>
+<a class="flex items-center justify-center px-4 h-10 leading-tight text-gray-500 bg-background-light border border-gray-300 hover:bg-gray-100 hover:text-gray-700 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white" href="#">3</a>
+</li>
+<li>
+<span class="flex items-center justify-center px-4 h-10 text-gray-500 bg-background-light border border-gray-300 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400">...</span>
+</li>
+<li>
+<a class="flex items-center justify-center px-4 h-10 leading-tight text-gray-500 bg-background-light border border-gray-300 hover:bg-gray-100 hover:text-gray-700 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white" href="#">10</a>
+</li>
+<li>
+<a class="flex items-center justify-center px-4 h-10 leading-tight text-gray-500 bg-background-light border border-s-0 border-gray-300 rounded-e-lg hover:bg-gray-100 hover:text-gray-700 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white" href="#"><span class="sr-only">Next</span>
+<span class="material-symbols-outlined">chevron_right</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

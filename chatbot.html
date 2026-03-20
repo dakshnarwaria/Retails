@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Space+Grotesk:wght@400;500;700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ea2a33",
+            "background-light": "#f8f6f6",
+            "background-dark": "#211111",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex h-full grow flex-col">
+<header class="flex shrink-0 items-center justify-between border-b border-white/10 dark:border-white/10 px-10 py-4">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold tracking-tight text-black dark:text-white">Jarvis</h2>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors" href="#">New Chat</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors" href="#">History</a>
+<a class="text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white transition-colors" href="#">Settings</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQJeNMYQTM6SiyW2Uh-A9uZ37OmxXI7rIgoG1s8cAD50_WN20ZkJNj8YPeqmqB-q4kEnEgCojQwRgIlJs4k-yH-uGKcnwm4tc73xwshT1d8TyQdgOJlJCtdT91fGbHIolqtNhj1aUDT2ffUsLXvDukzdaVAhdLAj9_qTk_gD-nNBCceiCpXM-I6rNhszErXG5U64SHzkaGpm_v6yikx2xIKT_E8CgNcy8VK8aceYu6B5niXCrophXy9QegtgOe9KpSF8dqDqGpfCQ");'></div>
+</div>
+</header>
+<main class="flex-1 flex flex-col p-4 md:p-6 lg:p-10">
+<div class="flex-1 max-w-4xl w-full mx-auto space-y-8">
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMfexV9_KIs17hAK_ShwE62FPivJI0kLNg9lm7OY1dm4GCjodJiq3UO1S9AdO3uNIyjcpHAChc9ha-3-vo0GCZGg3DUrpWKAmD229d-iZ6PuBFORN_Tx5FoMSucKRjeBzHpbcdy1lneYQ8r6AR8A425g0kL8Y_VLkSBDi-hPwuM3JQYQZgJ5f4BkLGsNVJUhoEV18YmH1fTC1DeVdnwRhQrfxEkPeSoC1foUr6L-IFKrXHi2KKIno9O7j8w-tVDeCcqRfIuwKNrFM");'></div>
+<div class="flex flex-col gap-1.5 items-start">
+<p class="text-sm font-medium text-black/50 dark:text-white/50">Jarvis</p>
+<div class="rounded-lg bg-black/5 dark:bg-white/5 px-4 py-3">
+<p class="text-black dark:text-white">Hello! How can I assist you today?</p>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-4 justify-end">
+<div class="flex flex-col gap-1.5 items-end">
+<p class="text-sm font-medium text-black/50 dark:text-white/50">Neha</p>
+<div class="rounded-lg bg-primary/90 text-white px-4 py-3">
+<p>Hi! I'm looking for latest trends in fashion.</p>
+</div>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf_a7EMall1BmMSEdvef-8xa2Wmf5TxhEQdNgocZQuOfB08DjoOPFakFIYK9HDa6PbWQiKQGhif4qk5-NH38Jv7Z8SuEjIvorgcaLU4tWb_d-jFs5vLGhHPl7LhzxuyXEVIrVZwf72xB_-TXdypdK5mIfdwMcw7OD9kpgFvWyZg4OlWp1IAzKVmkBlVpqn2xXw3kd0mgRc4gE8MKDzNEMIZaPQd8M-ipL4aH6PkE1M1mIHBYFJRf0N1ucuBW0dOPKI1btpByp3L-A");'></div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light dark:bg-background-dark py-4 px-4 md:px-10">
+<div class="max-w-4xl mx-auto">
+<form class="relative">
+<input class="form-input w-full rounded-lg bg-black/5 dark:bg-white/5 border-transparent focus:border-primary focus:ring-primary pl-4 pr-24 h-14 text-black dark:text-white placeholder:text-black/40 dark:placeholder:text-white/40" placeholder="Type your message..."/>
+<div class="absolute top-1/2 -translate-y-1/2 right-4 flex items-center gap-2">
+<button class="flex items-center justify-center p-2 rounded-full text-black/50 dark:text-white/50 hover:bg-black/10 dark:hover:bg-white/10 transition-colors" type="button">
+<span class="material-symbols-outlined text-2xl">mic</span>
+</button>
+<button class="flex items-center justify-center p-2 rounded-full text-black/50 dark:text-white/50 hover:bg-black/10 dark:hover:bg-white/10 transition-colors" type="button">
+<span class="material-symbols-outlined text-2xl">attach_file</span>
+</button>
+<button class="flex items-center justify-center rounded-full bg-primary text-white h-10 w-10 shrink-0" type="submit">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</form>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

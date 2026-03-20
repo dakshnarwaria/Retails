@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Generic Med.</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a2a",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Lexend"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px"
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-black dark:text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-20 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-4">
+<div class="flex h-16 items-center justify-between gap-8 border-b border-primary/20">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl">Birla Retails</span>
+<h2 class="text-xl font-bold tracking-tight"></h2>
+</div>
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary" href="#">Featured</a>
+<a class="text-sm font-medium text-primary" href="#">Wellness</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary" href="#">Beauty</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary" href="#">Accessories</a>
+<a class="text-sm font-medium text-black/60 dark:text-white/60 hover:text-primary" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center rounded-lg bg-black/5 dark:bg-white/5 px-3">
+<span class="material-symbols-outlined text-black/40 dark:text-white/40">search</span>
+<input class="w-full flex-1 bg-transparent py-2 px-2 text-sm focus:outline-none" placeholder="Search products..." type="search"/>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="relative flex h-10 w-10 items-center justify-center rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10">
+<span class="material-symbols-outlined">shopping_bag</span>
+<div class="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-white text-xs font-bold">2</div>
+</button>
+<button class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBw-WuDoDHnnsk3jTfkiyR-nv3TAb_tKeRbdCkhA4zDu6nK0Gi_tMccbNjVycD12cxVACVpNCY8N7RjPClZaoLQscD2v7hLuQUcBToH027tRc3Rc-f58ZPdUHzRwnYispwgJ4poesar5iR3gGYitY8YAtvg5b35us5CDaOoahdJxqRog2Jf8ongvN94ECnndAcavpWzMX0DlsdXH28lokihNp8V40fjIUlbrFei-wrd04H_5463DQuzPPWJyLUYe0yL5WC08w9I5A");'></button>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 py-8">
+<div class="mb-8">
+<div class="text-sm text-black/60 dark:text-white/60">
+<a class="hover:text-primary" href="#">Wellness</a>
+<span>/</span>
+<span class="text-black dark:text-white">Generic Medicines</span>
+</div>
+</div>
+<div class="mb-8 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
+<div class="flex flex-col gap-1">
+<h1 class="text-3xl font-bold tracking-tight">Generic Medicines</h1>
+<p class="text-black/60 dark:text-white/60">Explore a wide range of generic medicines for your health needs.</p>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<button class="flex items-center gap-1 rounded bg-black/5 dark:bg-white/5 px-3 py-1.5 text-sm font-medium hover:bg-black/10 dark:hover:bg-white/10">
+<span>Sort</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-1 rounded bg-black/5 dark:bg-white/5 px-3 py-1.5 text-sm font-medium hover:bg-black/10 dark:hover:bg-white/10">
+<span>Filter</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-1 rounded bg-black/5 dark:bg-white/5 px-3 py-1.5 text-sm font-medium hover:bg-black/10 dark:hover:bg-white/10">
+<span>Price</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-1 rounded bg-black/5 dark:bg-white/5 px-3 py-1.5 text-sm font-medium hover:bg-black/10 dark:hover:bg-white/10">
+<span>Dosage</span>
+<span class="material-symbols-outlined text-base">expand_more</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzoCa_KHO9_sOtZ7StftvSMaqsuar7hjYBuyZ2ArTV66jQMs6HoLiVqrnmBIKu663nKqDVLoZ1xRxWrM3hsQFqDYzk9tCRYMOmaZtS4YsMDyTvKJ6GKNh6EXMXNGBn29CKg3S44CbGEh5-32SgqxL7ITzfzDpS_nYV4dH42vJj96jO0dV89MP1OkTZ6N9Utxo_UNm1V8OUX8LKqenEaF1jVMkOiJ02QYscbbukH4rqG3eSDGoQdxHyANV_qzoVnBnqiO0WqgV7KQ");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Pain Relief</h3>
+<p class="text-sm text-black/60 dark:text-white/60">10mg - 24 Tablets</p>
+<p class="font-bold text-primary">$12.99</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7O6CDIK2Xp1DOrpD8Fh5Fg0dM2oCRt8CHWVBFRjabjgKe9HAK0JihhM2MbQ1N1ikCLF8wpM2qIBiQDsjOoLMtLCj1o0AE8KLMPbHHiz_Ef8qMuJmscct0nv5YPdTnyZyxfBKUKlXYtl-3SBDGu3hGMYUQ2yPvblw8wY82o54uyqildjb1KcPbuKOB59I6ELa0KLG7FKK7n6MwGFkXmOEky7Mm-o6VtA_a_qIkazGmSSviAWHz2RrMxzqgFIVGjrUrF8GiRzo_Lg");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Allergy Relief</h3>
+<p class="text-sm text-black/60 dark:text-white/60">5mg - 30 Tablets</p>
+<p class="font-bold text-primary">$15.50</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCrDc5xEtcBpHzONNjdS7ledgb51Y9Q0V9rHKJVOqIZoUgiAfs0QF5A0bdyNPthgoIPx9BI9TGXT65VMPS23lS-edFubb0v7r5IpyD3jf8VsFElyGLnXrMr_EIs37AxMATLqtyaHfV3o98j7GIzRcU7I8Iit9PakXJvuFAvYwfDfbRBj3deb4f6ZApA6x8Tp1z41zmI9qf1mEul9RscR1UtsiPoqlyORdXdXQ9yDhoFuKF8_v7itAzQc_IovNFvldkB7dPORazlaQ");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Cold &amp; Flu</h3>
+<p class="text-sm text-black/60 dark:text-white/60">Combination Pack</p>
+<p class="font-bold text-primary">$21.00</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmp1G_SbF7GB8gjR67G91v7dTYCh6ZOGBjBlHu3Mcn69MaWyl7mx2xS28RY7RWT9krbSaGSEFbeFu-qS8hNmDDrJgPeatu4Km_q_rn5GdgfNmRU3th4t25tvlgBUKjAGYZ1DtumQ7kD4WloxNfRwNGpTTig1tbI8JhIDuSjMcvDIYcUPKlkJhUNeGvHGyfCOYaoTnemJt_IPdLun6xtwRyx-RQ7KA-UGA59xxpfK3UNXGeucJ8Wc2eyuE9LCARDo7VD3K2wiCqaA");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Sleep Aid</h3>
+<p class="text-sm text-black/60 dark:text-white/60">2mg - 50 Capsules</p>
+<p class="font-bold text-primary">$18.75</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCT0P6NauOSY2UTQinVMsLTwIFbpjqnyOUMbpZSi44poq_xBMy6Lhu5htpLrtE_4id-2lHkEN_fOSeFezLYbjQm-7MHFWwP1TtFSHMIUp8pKs11pH_g5t7oGDeMeYtpgSbfONkeN8SB9zGHeqXQTZq7aQnerFeNvgI0f7R6Wo5-x3FrU-_bAMrRvELDVbmTblyrXu59mFv592mKetfVYtqaOMEh_K9SmANFnVuQVeCsHUigZ8BGxmHyRnB0Fdcg0BX12sCzfTUy1g");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Digestive Aid</h3>
+<p class="text-sm text-black/60 dark:text-white/60">500mg - 60 Tablets</p>
+<p class="font-bold text-primary">$9.99</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbs4EIwWt26jkDXVAHkElGgSTLH1Vpha2cWLqX9tU7p1iwg1Q4NDKK2yU0IfSGIccxE1-q5rPgbSUBMSBNC-iZ-64gOcAhyu_qxiPQpDjOaYGRQNLjj_zUylPxT3gbLeJroV1LP3-XDvP05zdsE9uY36jwKnvPGJj25Dx8jgMDV3o7dH4O-Psj7kDNc16WPJ-c-CKO9ouRV6aay5ML4QrUM-7I3XobwLEu-5o1GnkQ7U1CNLbmfvDesnzzawUgHFOql96-QJWYVA");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Vitamin D</h3>
+<p class="text-sm text-black/60 dark:text-white/60">1000 IU - 100 Softgels</p>
+<p class="font-bold text-primary">$8.50</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDxw04LgQ_aR6MjtdRHzj14Qk5oypkVdyOMYThcWt6QSI5FZdQrFexktpD9Gla6cSP2_CmE5jos1VNCog8barxUxwZJlO5riN9cS84GfIKEDGgS8iCXtqzL87UWJbqORBsn4rx_PfDSShlRiu0_V43vC-mVyQbg51OeUxKrZrniIXIPICGYJx52SG-Vn8E9zzVLfVJhuI7Eme3-goYITtRDLvxTiM5p8Qzfkz7kMUDcY2JaSIq47uDZ8yf6NsOQrvrUgW42Hk4Nqw");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Calcium</h3>
+<p class="text-sm text-black/60 dark:text-white/60">600mg - 120 Tablets</p>
+<p class="font-bold text-primary">$11.25</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg">
+<div class="aspect-square w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBYX_lBXk08mi5U2Ww_d_wng7rJNDRSK0c2PB2HOOy-na-uM5oOw9nQZu0fN_YC-rd6S15ImqLD7YqZLhFbAeQ-PrZLcI8__Sp8dWQ_t03behorQmJRNZpctVhZnCS3vm27xn6VxJzEINP-JNvhtaKjodC-mmZlXWiQ3dTLTVRJAMfe4oEcGaf-BtEDLOemLlzZArsQkqtTGnt2DxMLzWL_TGwJj-iYMXA86VY_h_LKO5J8Sp065-HTy9DhBGcpoRXLVqezr-7ZEQ");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100"></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/30 text-white backdrop-blur-sm opacity-0 transition-opacity group-hover:opacity-100 hover:bg-white/50">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div>
+<h3 class="font-medium">Generic Iron Supplement</h3>
+<p class="text-sm text-black/60 dark:text-white/60">65mg - 90 Tablets</p>
+<p class="font-bold text-primary">$7.99</p>
+</div>
+<button class="w-full rounded bg-primary py-2 text-sm font-bold text-white hover:bg-primary/90">Add to Cart</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-primary/20">
+<div class="container mx-auto px-4 py-8">
+<div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-2xl">health_and_safety</span>
+<h2 class="text-lg font-bold">Wellness Hub</h2>
+</div>
+<div class="flex flex-wrap justify-center gap-4 text-sm text-black/60 dark:text-white/60">
+<a class="hover:text-primary" href="#">About</a>
+<a class="hover:text-primary" href="#">Contact</a>
+<a class="hover:text-primary" href="#">FAQ</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+<p class="text-sm text-black/60 dark:text-white/60">© 2025 Birla Enterprises. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

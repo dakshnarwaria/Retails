@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea2a2a",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+              "accent-orange": "#ff8c00",
+              "accent-yellow": "#ffd700",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<title>Showcases</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-4">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-4xl">chair</span>
+<h2 class="text-xl font-bold tracking-tight text-black dark:text-white">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="text-sm font-medium text-black/70 dark:text-white/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">Beauty</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-black/50 dark:text-white/50">search</span>
+<input class="w-full min-w-0 flex-1 rounded-lg border border-primary/20 dark:border-primary/30 bg-transparent py-2 pl-10 pr-4 text-sm text-black dark:text-white placeholder:text-black/50 dark:placeholder:text-white/50 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Search" value=""/>
+</label>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg border border-primary/20 dark:border-primary/30 text-black/70 dark:text-white/70 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg border border-primary/20 dark:border-primary/30 text-black/70 dark:text-white/70 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQ7dpTbrV4gGTRhv-azgQJb8Oig4Pn9rs1cLFY-Gauyfs7FBB0aU5VNBsRGf-SRsYwtjWHOTPvXrKRdWd8DwdUTGuu1vBCey3aUbQhFowcO8jTyeAFXZ7Aef8DNhomuOByEb1UyNzwENBRGkEXsGOJNDYpW47yk_al-Y0pKPjchL7acma4Nb6sxtVfW8V--EYO2IMiGsEgey_hLA5-NRnI8s8HGF-iSza6sCNvj1FsgS_fpGaGYCQSE2K1iCLhnYeLKK_FL01eyQ");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center p-4 sm:p-6 md:p-10">
+<div class="w-full max-w-screen-xl">
+<div class="mb-8">
+<h1 class="text-4xl font-bold tracking-tighter text-black dark:text-white sm:text-5xl">Showcases</h1>
+<p class="mt-2 text-lg text-black/70 dark:text-white/70">Explore our exquisite collection of modern and elegant showcases.</p>
+</div>
+<div class="flex flex-col gap-8 lg:flex-row">
+<aside class="w-full lg:w-1/4">
+<div class="rounded-lg border border-primary/20 bg-background-dark/50 p-6 dark:border-primary/30">
+<h3 class="mb-4 text-xl font-semibold text-white">Filters</h3>
+<div class="space-y-4">
+<div>
+<label class="text-sm font-medium text-white/80" for="material">Material</label>
+<select class="mt-2 w-full rounded-md border-primary/30 bg-background-dark text-white focus:border-primary focus:ring-primary" id="material">
+<option>All</option>
+<option>Wood</option>
+<option>Metal</option>
+<option>Glass</option>
+</select>
+</div>
+<div>
+<label class="text-sm font-medium text-white/80" for="price-range">Price Range</label>
+<input class="mt-2 w-full accent-primary" id="price-range" max="1000" min="0" type="range"/>
+<div class="mt-1 flex justify-between text-sm text-white/60">
+<span>$0</span>
+<span>$1000</span>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-white/80" for="sort-by">Sort By</label>
+<select class="mt-2 w-full rounded-md border-primary/30 bg-background-dark text-white focus:border-primary focus:ring-primary" id="sort-by">
+<option>Featured</option>
+<option>Newest</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+</select>
+</div>
+<button class="w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Apply Filters</button>
+</div>
+</div>
+</aside>
+<div class="grid flex-1 grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+<div class="group flex flex-col overflow-hidden rounded-lg border border-primary/20 bg-background-dark/30 shadow-lg transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 dark:border-primary/30">
+<div class="relative h-64 w-full overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDyxCJQcEfuOCTwrocoyNJ02bC5H_nklvBdcOn7fEFIgTh-yhjfwvgGqh2qp4OHH4ikB8cXa3szaAMU1Rd72UYGNDvpbnJDDxg3narW2VLubI2cerNsl5xV6IUBzSMtzbYykJVfwXg7g8JTIqtF26yqPsh_Dvd1ksD6ZQk5BlZZuzV-GKiOmXfPEzX79Ca1umwDKde4RToHvCz4w9GFgPbitoY-ldXabt42nIJWaoD7uHX--RSv8F-8AuNocsCkwpLJNkacNW_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-white">Elysian Showcase</h3>
+<p class="mt-2 text-sm text-white/70">Dimensions: 120cm x 40cm x 180cm</p>
+<p class="mt-1 text-sm text-white/70">Material: Oak Wood, Glass</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-2xl font-semibold text-accent-yellow">$899.99</p>
+<button class="rounded-md bg-accent-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-orange/80">View Details</button>
+</div>
+<button class="mt-4 w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Add to Cart</button>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-lg border border-primary/20 bg-background-dark/30 shadow-lg transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 dark:border-primary/30">
+<div class="relative h-64 w-full overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDyxCJQcEfuOCTwrocoyNJ02bC5H_nklvBdcOn7fEFIgTh-yhjfwvgGqh2qp4OHH4ikB8cXa3szaAMU1Rd72UYGNDvpbnJDDxg3narW2VLubI2cerNsl5xV6IUBzSMtzbYykJVfwXg7g8JTIqtF26yqPsh_Dvd1ksD6ZQk5BlZZuzV-GKiOmXfPEzX79Ca1umwDKde4RToHvCz4w9GFgPbitoY-ldXabt42nIJWaoD7uHX--RSv8F-8AuNocsCkwpLJNkacNW_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-white">Aether Display Cabinet</h3>
+<p class="mt-2 text-sm text-white/70">Dimensions: 90cm x 35cm x 160cm</p>
+<p class="mt-1 text-sm text-white/70">Material: Metal, Tempered Glass</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-2xl font-semibold text-accent-yellow">$749.99</p>
+<button class="rounded-md bg-accent-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-orange/80">View Details</button>
+</div>
+<button class="mt-4 w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Add to Cart</button>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-lg border border-primary/20 bg-background-dark/30 shadow-lg transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 dark:border-primary/30">
+<div class="relative h-64 w-full overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDyxCJQcEfuOCTwrocoyNJ02bC5H_nklvBdcOn7fEFIgTh-yhjfwvgGqh2qp4OHH4ikB8cXa3szaAMU1Rd72UYGNDvpbnJDDxg3narW2VLubI2cerNsl5xV6IUBzSMtzbYykJVfwXg7g8JTIqtF26yqPsh_Dvd1ksD6ZQk5BlZZuzV-GKiOmXfPEzX79Ca1umwDKde4RToHvCz4w9GFgPbitoY-ldXabt42nIJWaoD7uHX--RSv8F-8AuNocsCkwpLJNkacNW_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-white">Solstice Vitrine</h3>
+<p class="mt-2 text-sm text-white/70">Dimensions: 100cm x 45cm x 190cm</p>
+<p class="mt-1 text-sm text-white/70">Material: Walnut, Brass</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-2xl font-semibold text-accent-yellow">$1,199.99</p>
+<button class="rounded-md bg-accent-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-orange/80">View Details</button>
+</div>
+<button class="mt-4 w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Add to Cart</button>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-lg border border-primary/20 bg-background-dark/30 shadow-lg transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 dark:border-primary/30">
+<div class="relative h-64 w-full overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDyxCJQcEfuOCTwrocoyNJ02bC5H_nklvBdcOn7fEFIgTh-yhjfwvgGqh2qp4OHH4ikB8cXa3szaAMU1Rd72UYGNDvpbnJDDxg3narW2VLubI2cerNsl5xV6IUBzSMtzbYykJVfwXg7g8JTIqtF26yqPsh_Dvd1ksD6ZQk5BlZZuzV-GKiOmXfPEzX79Ca1umwDKde4RToHvCz4w9GFgPbitoY-ldXabt42nIJWaoD7uHX--RSv8F-8AuNocsCkwpLJNkacNW_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-white">Orion Curio Cabinet</h3>
+<p class="mt-2 text-sm text-white/70">Dimensions: 80cm x 30cm x 150cm</p>
+<p class="mt-1 text-sm text-white/70">Material: Mahogany, Glass</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-2xl font-semibold text-accent-yellow">$699.99</p>
+<button class="rounded-md bg-accent-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-orange/80">View Details</button>
+</div>
+<button class="mt-4 w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Add to Cart</button>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-lg border border-primary/20 bg-background-dark/30 shadow-lg transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 dark:border-primary/30">
+<div class="relative h-64 w-full overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDyxCJQcEfuOCTwrocoyNJ02bC5H_nklvBdcOn7fEFIgTh-yhjfwvgGqh2qp4OHH4ikB8cXa3szaAMU1Rd72UYGNDvpbnJDDxg3narW2VLubI2cerNsl5xV6IUBzSMtzbYykJVfwXg7g8JTIqtF26yqPsh_Dvd1ksD6ZQk5BlZZuzV-GKiOmXfPEzX79Ca1umwDKde4RToHvCz4w9GFgPbitoY-ldXabt42nIJWaoD7uHX--RSv8F-8AuNocsCkwpLJNkacNW_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-white">Nova Etagere</h3>
+<p class="mt-2 text-sm text-white/70">Dimensions: 110cm x 40cm x 170cm</p>
+<p class="mt-1 text-sm text-white/70">Material: Steel, Smoked Glass</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-2xl font-semibold text-accent-yellow">$999.99</p>
+<button class="rounded-md bg-accent-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-orange/80">View Details</button>
+</div>
+<button class="mt-4 w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Add to Cart</button>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-lg border border-primary/20 bg-background-dark/30 shadow-lg transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20 dark:border-primary/30">
+<div class="relative h-64 w-full overflow-hidden">
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDyxCJQcEfuOCTwrocoyNJ02bC5H_nklvBdcOn7fEFIgTh-yhjfwvgGqh2qp4OHH4ikB8cXa3szaAMU1Rd72UYGNDvpbnJDDxg3narW2VLubI2cerNsl5xV6IUBzSMtzbYykJVfwXg7g8JTIqtF26yqPsh_Dvd1ksD6ZQk5BlZZuzV-GKiOmXfPEzX79Ca1umwDKde4RToHvCz4w9GFgPbitoY-ldXabt42nIJWaoD7uHX--RSv8F-8AuNocsCkwpLJNkacNW_g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-white">Celeste Showcase</h3>
+<p class="mt-2 text-sm text-white/70">Dimensions: 95cm x 38cm x 175cm</p>
+<p class="mt-1 text-sm text-white/70">Material: Birchwood, Glass</p>
+<div class="mt-4 flex items-center justify-between">
+<p class="text-2xl font-semibold text-accent-yellow">$829.99</p>
+<button class="rounded-md bg-accent-orange px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-orange/80">View Details</button>
+</div>
+<button class="mt-4 w-full rounded-md bg-primary py-2 font-semibold text-white transition-colors hover:bg-primary/80">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

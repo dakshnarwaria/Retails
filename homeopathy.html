@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Homeopathic Med.</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Lexend"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px"
+            },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-slate-200/50 dark:border-slate-800/50 bg-background-light/80 dark:bg-background-dark/80 px-4 sm:px-10 py-3 backdrop-blur-sm">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-slate-900 dark:text-white">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_330">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+<h2 class="text-lg font-bold">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium text-primary" href="#">Wellness</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Beauty</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex flex-1 items-center justify-end gap-2 sm:gap-4">
+<label class="relative hidden sm:block w-full max-w-xs">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 dark:text-slate-400"> search </span>
+<input class="form-input w-full rounded-lg border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark placeholder-slate-500 dark:placeholder-slate-400 pl-10 focus:border-primary focus:ring-primary" placeholder="Search" value=""/>
+</label>
+<div class="flex gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-slate-200/50 hover:bg-slate-200 dark:bg-slate-800/50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300"> favorite_border </span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-slate-200/50 hover:bg-slate-200 dark:bg-slate-800/50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300"> shopping_bag </span>
+</button>
+</div>
+<button class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDsmjsjlovAvhm_bZAdjMgMl5kUfHnY7kZkbp1AIXEf7QkGMCABHMRdlPuUcc4VoCq8I81tmRDZviv_6Puras4ued_GeUGBAPgctXtKWCbwnwQPjAOCnJlgsSJI-49I4WtlGyDRDnIDzZ_vYaUh4DfAeTCgu9daVGgpSccanpR3uEbzowkzuDac7LEPYX2buAB5Mz4m0JWQ-cH61fcoVQUYJ_RPHSIPP84Apezyj3W2ulPMWGQiCbOXgc5v8UKWH7KfPc8pkX0lZA");'></button>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-7xl">
+<div class="flex items-center gap-2 p-4 text-sm">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="#">Wellness</a>
+<span class="text-slate-400 dark:text-slate-500">/</span>
+<span class="font-medium text-slate-800 dark:text-slate-200">Homeopathy</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 p-4">
+<h1 class="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Homeopathy</h1>
+<div class="flex items-center gap-2">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200/50 dark:bg-slate-800/50 px-4 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span>Sort: Featured</span>
+<span class="material-symbols-outlined text-sm"> expand_more </span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200/50 dark:bg-slate-800/50 px-4 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span>Filters</span>
+<span class="material-symbols-outlined text-sm"> tune </span>
+</button>
+</div>
+</div>
+<p class="max-w-3xl p-4 text-slate-600 dark:text-slate-400"> Explore our curated selection of homeopathic remedies, known for their natural approach to wellness. Find solutions for various health concerns, from stress relief to immune support, all crafted with care and precision. </p>
+<div class="grid grid-cols-[repeat(auto-fill,minmax(220px,1fr))] gap-6 p-4">
+<div class="group flex flex-col gap-3 rounded-xl bg-background-light dark:bg-background-dark border border-slate-200/80 dark:border-slate-800/80 overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-primary/10 transition-all duration-300">
+<div class="relative overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWs1ZDtbTSsmXBuXA39uxKRBRdh_lTBcIpiAnwtobG9lEKD-uIcu-lEyfGpkZrSA6aB9h3hpTXzaCU-JJxUSbUXUTlQutaggcCooJsYbeJ5tkKKymoT_q_S-wA3CpO6CNdtq3L8k4IkmpNVFHueABJY6LhJevQAmPu4lg3PcO_6lbxABmQ_NPzvzsxPRzv1Sxu01gOdybQsSqc4QQ-VbIAjn1KJBq6c1PPqvoKjHAtWiChNBulPfVMfiaSJoG-cf-GzsZ7LB3P1Q");'></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/50 dark:bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary"> favorite_border </span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="font-bold text-slate-900 dark:text-white">Natural Sleep Aid</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex-grow">Gentle formula for restful sleep</p>
+<div class="flex justify-between items-center mt-2">
+<span class="text-lg font-bold text-primary">$12.99</span>
+<button class="bg-primary text-white h-9 px-4 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-base"> add_shopping_cart </span>
+                    Add
+                  </button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-background-light dark:bg-background-dark border border-slate-200/80 dark:border-slate-800/80 overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-primary/10 transition-all duration-300">
+<div class="relative overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnpk1FzKu0a66DOD-2gYp3G175VewRoMBnLAmlrGkwsmFbyOYvJsnBryZMuM7AP5qXIklX1x6fLkLuIbfmoCh_ZBHqePu26GxoTjNY6OhxLS--A7W42fncZmx2Dnzd42q4HUtghJDarGXGwWkxr9EDI7NEqEtfYKPxL5Sp_JUZ__pJdeXHOH8wBpGz_z0RbpBSeEVYBqEAZtowD-PDGGbnDxF51uhaQ_mRDQbNZlmYUtsoPukiebPlQJ0dMtsjB0pRl8waaBb70w");'></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/50 dark:bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary"> favorite_border </span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="font-bold text-slate-900 dark:text-white">Stress Relief Drops</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex-grow">Calming drops for daily stress</p>
+<div class="flex justify-between items-center mt-2">
+<span class="text-lg font-bold text-primary">$15.50</span>
+<button class="bg-primary text-white h-9 px-4 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-base"> add_shopping_cart </span>
+                    Add
+                  </button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-background-light dark:bg-background-dark border border-slate-200/80 dark:border-slate-800/80 overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-primary/10 transition-all duration-300">
+<div class="relative overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBaz1xDmGqE2VsOpGqYti_AVoVyNQ3rm1WMLorRvNb4I-lBudIY4_O_jgt5cM6VWr1PFDyaAUfRlGLW9aq6JTFMVKd2eqbSYuMshBnwFREm1fLPxzN1BYCS6eCXeLCOlKUkjea5XMQeXoX2_rRtd_5fo-fCxxJpB1U75pS6I4OMmBg_--2eNtyxIdn4JhDPFeaSafgPbrLMh5jazqzB2jxnPTCrBVSWQ0aejhKVyd4o9ycfWPubbmb-8z8q4o7JSzp13uyy7QvbDw");'></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/50 dark:bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary"> favorite_border </span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="font-bold text-slate-900 dark:text-white">Immune Support Tablets</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex-grow">Boost your immune system naturally</p>
+<div class="flex justify-between items-center mt-2">
+<span class="text-lg font-bold text-primary">$18.00</span>
+<button class="bg-primary text-white h-9 px-4 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-base"> add_shopping_cart </span>
+                    Add
+                  </button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-background-light dark:bg-background-dark border border-slate-200/80 dark:border-slate-800/80 overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-primary/10 transition-all duration-300">
+<div class="relative overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAr4r9BXZ0C5zkHOm3lU62AkmYxXVnP7caZj6heN72Cm4Nu4ZD760j86GwVVKFGYtqRsfRNh88XUwJf57Na36G2DI71RlZcgmG0iLaLqPnA6OEM6LJcO1SMOKcEYd5LysX_GGlneBmvLCaYr0_fHVKfaSfVlMsisK6xqCYIVqP3EdbYrNLkvT_VunVRKxU_kQ7UFJEmY8NKuflXz_ZxmVeh7y65U--2AsHdD3t89lULyOZPXvEuFnaOt--WK8L5ggNjk0ugxc8bPQ");'></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/50 dark:bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary"> favorite_border </span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="font-bold text-slate-900 dark:text-white">Digestive Harmony Blend</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex-grow">Soothing blend for digestive comfort</p>
+<div class="flex justify-between items-center mt-2">
+<span class="text-lg font-bold text-primary">$14.75</span>
+<button class="bg-primary text-white h-9 px-4 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-base"> add_shopping_cart </span>
+                    Add
+                  </button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-background-light dark:bg-background-dark border border-slate-200/80 dark:border-slate-800/80 overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-primary/10 transition-all duration-300">
+<div class="relative overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDb6Y0jHPf_2yAIn3C-SucdJIVTQXNCGOFfwDz6FOeVYoakhST7ubg3Bj4iHEHM-l5MSUYYdhdBUPimGmQYdBef8fLirgoebQJjNdCYfznQ3W-M8CrGhiUACZ8nt0d1ChquV_rKnCjF2oHLBTZk5wAJJQmSo2OeRdw4JVZg3iGkeEbjf_Ye8Jix7E5hIhZjzKfWooEUxdxpTWhKZzZwEtPtjJ0ntUGzF1XB8Yejm2tWl6VKp07jkVLLqqJQ05w3dTVtUFPuGsX1Rw");'></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/50 dark:bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary"> favorite_border </span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="font-bold text-slate-900 dark:text-white">Allergy Relief Spray</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex-grow">Fast-acting relief from allergy symptoms</p>
+<div class="flex justify-between items-center mt-2">
+<span class="text-lg font-bold text-primary">$21.99</span>
+<button class="bg-primary text-white h-9 px-4 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-base"> add_shopping_cart </span>
+                    Add
+                  </button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col gap-3 rounded-xl bg-background-light dark:bg-background-dark border border-slate-200/80 dark:border-slate-800/80 overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-primary/10 transition-all duration-300">
+<div class="relative overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAk23sK-kbP_33NJApqKDZK704XqhsuRyJgSNdgE8hIP6OqNdQIeZDru0w390Mo3bceARGtyt_fDRFJ8eTPg3thJN8oS16FLtlPFEBZDgOiViR27RftslRQKlSf3U2p67x3PUbFDlI65Ngm8BxBT49t19mKfpocuC_z2_r7Smz4vy3h9Cdv6vBh4aHeModChBu1n52f_8AmbMpMcogr45m24kKwMXecVe29oAAHeErqRwWC-Nv7QclLtPfLvrspqjwaAmbKMIu-yw");'></div>
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-white/50 dark:bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary"> favorite_border </span>
+</button>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="font-bold text-slate-900 dark:text-white">First Aid Kit</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex-grow">Essential remedies for minor injuries</p>
+<div class="flex justify-between items-center mt-2">
+<span class="text-lg font-bold text-primary">$29.99</span>
+<button class="bg-primary text-white h-9 px-4 rounded-lg text-sm font-bold flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-base"> add_shopping_cart </span>
+                    Add
+                  </button>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center p-4 gap-1">
+<a class="flex h-10 w-10 items-center justify-center rounded-lg hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined"> chevron_left </span>
+</a>
+<a class="text-sm font-bold flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white" href="#">1</a>
+<a class="text-sm font-medium flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors" href="#">2</a>
+<a class="text-sm font-medium flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors" href="#">3</a>
+<span class="text-sm font-medium flex h-10 w-10 items-center justify-center text-slate-500 dark:text-slate-400">...</span>
+<a class="text-sm font-medium flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors" href="#">10</a>
+<a class="flex h-10 w-10 items-center justify-center rounded-lg hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined"> chevron_right </span>
+</a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

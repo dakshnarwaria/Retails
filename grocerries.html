@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Groceries </title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Work Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen w-full flex-col">
+<header class="border-b border-gray-200/10 dark:border-gray-700/50 px-4 sm:px-6 lg:px-8">
+<div class="container mx-auto flex h-16 items-center justify-between">
+<div class="flex items-center gap-6">
+<a class="flex items-center gap-2 text-xl font-bold text-gray-900 dark:text-white" href="#">
+<span class="material-symbols-outlined text-primary text-3xl"> local_mall </span>
+              Birla Retails 
+            </a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Shop</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Brands</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Offers</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500"> search </span>
+<input class="w-full rounded-full bg-gray-100 dark:bg-background-dark border border-transparent dark:border-gray-700/50 pl-10 pr-4 py-2 text-sm focus:border-primary focus:ring-primary" placeholder="Search" type="text"/>
+</div>
+<button class="rounded-full p-2 hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300"> favorite_border </span>
+</button>
+<button class="rounded-full p-2 hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300"> shopping_bag </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtLDo9WP4Cq9BT6OSCnuwAcwdcGPtmT8YRjvIt_PNO2idIuo3V4fIazExKjji-dnGyjnJ5qpefG5I5nTtwSHJSTig1HKyf_zVeDUIWY5NpQ-M9AIo4wZTShAjqe2dXXfbkXsVUhWgfKygCohj_Wc4gASaGhsnjBh66w3QY9p3jPdL-eEBTy6q5TH6BJgqDVdNam7s67rtQq4BE81-ngvqW1KoCSGwCdTxbJKZbvoY91UYBl8sxESifdUU11aJgF5LpkOh0l1jTfw");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="mb-10">
+<h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl">Groceries</h1>
+<p class="mt-4 max-w-2xl text-lg text-gray-600 dark:text-gray-400">Fresh ingredients and daily essentials, delivered to your door.</p>
+</div>
+<div class="mb-12">
+<div class="grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+<a class="group flex flex-col items-center gap-3 rounded-lg bg-gray-100/50 dark:bg-gray-800/20 p-4 text-center transition-all duration-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl"> ramen_dining </span>
+</div>
+<h2 class="text-base font-semibold text-gray-800 dark:text-gray-200">Snacks</h2>
+<button onclick="window.location.href='http://127.0.0.1:5500/snacks.html'">View Snacks</button>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg bg-gray-100/50 dark:bg-gray-800/20 p-4 text-center transition-all duration-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl"> soap </span>
+</div>
+<h2 class="text-base font-semibold text-gray-800 dark:text-gray-200">Bath Essentials</h2>
+<button onclick="window.location.href='http://127.0.0.1:5500/Bath%20essentials.html'">View Essentials</button>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg bg-gray-100/50 dark:bg-gray-800/20 p-4 text-center transition-all duration-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl"> pets </span>
+</div>
+<h2 class="text-base font-semibold text-gray-800 dark:text-gray-200">Petcare</h2>
+<button onclick="window.location.href='http://127.0.0.1:5500/pet%20care.html'">View Pet Cares</button>
+</a>
+<a class="group flex flex-col items-center gap-3 rounded-lg bg-gray-100/50 dark:bg-gray-800/20 p-4 text-center transition-all duration-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl"> local_convenience_store </span>
+</div>
+<h2 class="text-base font-semibold text-gray-800 dark:text-gray-200">Daily Needs</h2>
+<button onclick="window.location.href='http://127.0.0.1:5500/daily%20needs.html'">View Daily Needs</button>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<div class="group relative overflow-hidden rounded-lg">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0j49XoM1JOh4AsPM99crUa6V7qT5j7VOECcPscAkUjZ-iuYc1rxr8UTJQdCK3lLTvtC_CtvqMXwUOqjpw24-ZGUEa5204Bxfcl69ufFt8d53fGICl-RfdxMUlRCL4LkringW_-yrt1oBBXtViDFj6w5AaGEsl1p3jDLHs2Lx-UA2LMZbdr4dDMkZy5nd_dkSzYg3CBEWsfHRpGjXPLnKdL5W9qnUbccNzVx6rTj6_wuGzdUIbAqpyiAktsqUVdzLObsd6K5CexQ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h3 class="font-semibold text-white">Crunchy Snacks</h3>
+<p class="text-sm text-gray-300">Starting from $2.99</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8uKmHbeejlDlRv9F-Pjp0Z6gR9BAmW09gbTMNrI5EHHMt2dEepQKoBK3c8Yo0RRZacrNFCiVY3k2Hji-IIsDbS26rFFgfh7Y3XYSP8Av20xP_sw2TM5vGbfaRo3JfswuTN7a5fPfJNORh0_RDjO8AhIGHZ4zbKPWOhg0WoW1PgKoMMUPeFOgwFEYGlgdLjctplE9Z1WW0ySUhXPsbafYqdO5SnY9g6Jatecn-QrXWXkjQ2jwG-986Xo2rqw7OfTT9ITF4HGOe3g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h3 class="font-semibold text-white">Soothing Soaps</h3>
+<p class="text-sm text-gray-300">Buy 2, Get 1 Free</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkBO20ruNfgYdJRCNKMJ6ZNA0M4pT7i6GDzJRx1sTa8l0KAGOAb-godl8sd7K0Xzvm5j3ojvqxtwm2KUkyZpdnTApUfYzW3ysvje4xbj4F0LH2cv0Uf2vffDStt7Q5IkDZGUIfP9quVvEE3phb6mmKI4UCXwyhlm9B5I4oZZSKUg3GOLTj7do7-Cx7UQyPu3137AOUqA630W4a4HY2iGnpIFZKvGihOhXeQk1qSwQYhOH2cDaxXtpyXoqoiik5A2taAM_kWd4v-A");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h3 class="font-semibold text-white">Pet Food &amp; Treats</h3>
+<p class="text-sm text-gray-300">Up to 25% Off</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-lg">
+<div class="h-64 w-full bg-cover bg-center transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAm19OFbxVyVSUr0MzjbaQlLdrqAKAKkKCCgDU1eyVzjuHn9miORLkQEmpy8fRcTPqSl4HXrC_BtKflWYQLuXgBPa0qHbyGKjtu9xO0CZyZLk0-ErRW3RXe0UHcDhvVIsGxHUc6LZoARWgNddo17tYsl-GjYSE9-UBCmSXlK_ht82dASfYpzKUYwqcpl8X5BjedVoIzc23kgx_mw_UfZdp75wKOUAsURr02nxoj7RUYU1IbcaDik5rGLDwa1CsGimX0LE-HA8loUw");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-4">
+<h3 class="font-semibold text-white">Fresh Produce</h3>
+<p class="text-sm text-gray-300">Farm to Table</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

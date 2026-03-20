@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Plus+Jakarta+Sans:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title> Fashion</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between border-b border-gray-200 dark:border-white/10">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-gray-900 dark:text-white">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Brands</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<svg class="h-5 w-5 text-gray-400 dark:text-gray-500" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="w-full rounded-lg border-none bg-white/10 dark:bg-black/10 py-2 pl-10 pr-4 text-sm text-gray-900 dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark" placeholder="Search" type="search"/>
+</div>
+<button class="rounded-lg p-2 text-gray-600 dark:text-gray-300 hover:bg-primary/10 hover:text-primary dark:hover:text-primary transition-colors">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"></path>
+</svg>
+</button>
+<button class="rounded-lg p-2 text-gray-600 dark:text-gray-300 hover:bg-primary/10 hover:text-primary dark:hover:text-primary transition-colors">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWvdb0NjIhUDv6iQq24ZWnGwOBrLbRC3gHtsxQOgKDsuLsWXTx8F4QrUHYL2rN3KfaqC7bQga10jmbO0_scCKa8i4GY_a6P5Y7igSSr580HE4XLN-Q6w6MIoup3SkMkQzTBamEBiHfivzq_m71vj4o9sJ1TZX5mLoNQ_yc3LVg8Ul0IrdFQYkfkW_aBHikssJzWkHYVBThiTONO0-ZiqTDKoPX4bLF2SQo-KGvWb_IusidoB3cBWXdD4E8qioLoNqhwfp2E1PiEQ");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white mb-12">Shop by Category</h1>
+<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+<div class="group relative col-span-1 md:col-span-2 lg:col-span-1 rounded-xl overflow-hidden h-96">
+<img alt="Jewelry" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwEODb743InSFlEPDH86MGffCbG1Wb7Xq6MXtqF5gXF3McDHRAuql66BjHr2sJ3wM63eLK4O8CaJzIu3Kxh9bzQZMPCR1WBe4zd3kJMREUEfagx3ygLO2zwl8lfLpzw2lusFEX_2s8Jsk-rNxDpa-9Lgg0qIeqKdV_NMYqCDpEUH0uoHNZsjnXTFuuqB-hOKS3f33d9nWnd9hMYKEh63oZTdJTB7eWqBX-Je9qZB8Khz0C1v7DbteAp7es6-HAxathog_mxzB2rA"/>
+<img alt="Makeup" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-0 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCypahPYGrMnQcSibTEWGt6mY4mS3QUqGn1hlL4USKUOPsP28hRQ5TV6wodQXExLiaGh5cAV0sUPNRRo6fQQF1fhTr8cJMQWFNpXEnOuyYhWiyWcjnWtmoJ4IiL-QYEib9_BADDK9j6OTPPWh3j8G6wDBtUOSQ33ODOXtuTm797pJLfF_ZlU_lqoVWxuo52LK_SbqzRexN6dwUSZpd5TOHT1kZGJH71_bKV0ARM0lGvixX_-6q59ST8BRD4xYaNELqzf_SkXvpJgw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative flex h-full flex-col justify-end p-6">
+<span class="material-symbols-outlined text-white text-5xl mb-2">diamond</span>
+<h2 class="text-2xl font-bold text-white">Accessories &amp; Beauty</h2>
+<p class="mt-1 text-sm text-white/80">Jewelry, makeup &amp; more</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/accosseries.html'">View Accessories</button>
+</div>
+</div>
+<div class="group relative rounded-xl overflow-hidden h-96">
+<img alt="Men's Fashion" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl6hyg8E-93MMfS1oCoFnG-XDXjrtN-prBE3rDegvG82XL5DOQykKhQAR9jqSPW2RrXOQeew3TjBHB2EksQzK-5fKyF5KNdWMtH00Tq2Y1tRdyWk0cB6FidJh64Y8rIEg-QzBQ-alzKUWwvFkcXbVr9mLnFTcuoKZwmzIm_tuLZ9IoGX1oXd51bBpZNrpNLXw-Y7vq951wMp1DQLHAyoGwtqLqLHY0MNWrT1_LjTSHKSQFQfdjeD0yXtpZ-dXAdlB0OGpnlsQ-qw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative flex h-full flex-col justify-end p-6">
+<span class="material-symbols-outlined text-white text-5xl mb-2">man</span>
+<h2 class="text-2xl font-bold text-white">Men's Fashion</h2>
+<p class="mt-1 text-sm text-white/80">Stylish apparel for him</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/mens.html'">View Men's Fashion</button>
+</div>
+</div>
+<div class="group relative rounded-xl overflow-hidden h-96">
+<img alt="Women's Fashion" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYv5w76dakMrYNkqVzac5JbGLTSC39UmF8xRhsei8ovHziotjA9ETlfrdMXfv6mKy4PItxTefvOxXyUVufkjoapju94ye7dpU6SLkeRuV8biANRIby_2z4_mHUyqomd0bYRDzfjhAZrpC0xg8odoMa-VwYf0Ve5EwZHFpKiUGYRvgMtwp_XFaaKPa6iEuCzxRf9jEIYYjg1cgPT6IhNhCALPSN4TsshL2xRl0R9U-5RfdryuzCAGkInfJsVGWJMahbiihqObtASg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative flex h-full flex-col justify-end p-6">
+<span class="material-symbols-outlined text-white text-5xl mb-2">woman</span>
+<h2 class="text-2xl font-bold text-white">Women's Fashion</h2>
+<p class="mt-1 text-sm text-white/80">Chic and elegant styles</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/womens.html'">View Women's Fashion</button>
+</div>
+</div>
+<div class="group relative col-span-1 md:col-span-2 lg:col-span-3 rounded-xl overflow-hidden h-96">
+<img alt="Kids Fashion" class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD3jKKC625ztG4CcTIOV9XaH8N_POdyETCsKUXDfwR4LfHtQuev-TScwPX6V7u64gItNY9QwbiBpaN8xyRNBhnvRalsdwUfgkNLfWDJZswjsxx8wuE1370LF4KhHNC6M7snoAPEhoZWMWNgDbrJVXyr5BKUPa2Rz3g8_NJGukc-PRGMoN9W6k1C_s8r1miAPTCIptnN0e7FwXWvy47_OL7W4N_M7s-nZGvaAKMUz90pl64Tf8IX5gxrkneVsRK2CTI3fWqVkiM5g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative flex h-full flex-col justify-end p-6">
+<span class="material-symbols-outlined text-white text-5xl mb-2">stroller</span>
+<h2 class="text-2xl font-bold text-white">Kids' Fashion</h2>
+<p class="mt-1 text-sm text-white/80">Fun and comfortable clothing for children</p>
+<button onclick="window.location.href='http://127.0.0.1:5500/kids.html'">View Kid's Fashion</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
+
+
+

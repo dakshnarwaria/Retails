@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Men's Section</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-10 w-full border-b border-white/10 bg-background-light/80 px-4 py-3 backdrop-blur-sm dark:bg-background-dark/80 sm:px-6 lg:px-10">
+<div class="mx-auto flex max-w-7xl items-center justify-between">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-3" href="#">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold text-slate-800 dark:text-white">Birla Retails</h2>
+</a>
+<nav class="hidden items-center gap-8 lg:flex">
+<a class="text-sm font-medium text-slate-600 transition-colors hover:text-primary dark:text-slate-300 dark:hover:text-primary" href="#">New Arrivals</a>
+<a class="text-sm font-medium text-slate-600 transition-colors hover:text-primary dark:text-slate-300 dark:hover:text-primary" href="#">Featured</a>
+<a class="text-sm font-medium text-slate-600 transition-colors hover:text-primary dark:text-slate-300 dark:hover:text-primary" href="#">Women</a>
+<a class="text-sm font-bold text-primary" href="#">Men</a>
+<a class="text-sm font-medium text-slate-600 transition-colors hover:text-primary dark:text-slate-300 dark:hover:text-primary" href="#">Beauty</a>
+<a class="text-sm font-medium text-slate-600 transition-colors hover:text-primary dark:text-slate-300 dark:hover:text-primary" href="#">Accessories</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:block">
+<label class="relative">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<svg class="text-slate-400 dark:text-slate-500" fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="h-10 w-full min-w-40 max-w-xs rounded-lg border-0 bg-white/50 pl-10 pr-4 text-sm text-slate-700 placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:bg-black/20 dark:text-slate-300 dark:placeholder:text-slate-500 dark:focus:ring-offset-background-dark" placeholder="Search" value=""/>
+</label>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 transition-colors hover:bg-primary/20 hover:text-primary dark:text-slate-300 dark:hover:bg-primary/30">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"></path>
+</svg>
+<span class="sr-only">Wishlist</span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 transition-colors hover:bg-primary/20 hover:text-primary dark:text-slate-300 dark:hover:bg-primary/30">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+<span class="sr-only">Cart</span>
+</button>
+<button>
+<div class="size-10 rounded-full bg-cover bg-center bg-no-repeat ring-2 ring-primary/50 ring-offset-2 ring-offset-background-light dark:ring-offset-background-dark" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDoagz_E9YItzy078NvvnL1dAlSZp4udETQO5seX4pG9_WrdH6A9Owu0I61M-AaC1elYSTGdwUo6w-kSPJAjR1TLL96PLxDNOW5GMon_VLC88-NJm14lo5R89MpWyyH5OaCUlHEhU1WyqjvP14LXINyvrGdmn4Nv3dz0fkDjKk5euSPRvHw5z-PfbL1wh-N8tqVABrpF3oDALD7x-ynDocJSvvmATKN1eFzBSckn9oj2tp6npf43UgX6V6aDQMErSed-K_q_RQEg");'></div>
+<span class="sr-only">User profile</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+<div class="mb-8">
+<h1 class="text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white sm:text-5xl">Men's Fashion</h1>
+<p class="mt-4 text-lg text-slate-600 dark:text-slate-400">Discover our curated collection of men's clothing and accessories.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="aspect-square w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCv_AKIMErzXyAJMtqcSOw2_GTTdP694J-ZCVLDNFUOnQ6Y_Eyhb5Kkmq0UbpRrLlKAy1KLut14fWaVO_dsRmmLbMihGa8SMb12W21QvYdc5VTsL4t6p5u11WZYa0GfPzQrA4CUr79wAp-azilfayJOaaIYJbKTMg_N9ukZv531aBfLQa1oQNX2R9jjbELlnVEn3szTiJG3eepDMmD8ctBy5r4_JXWJWOrIqALCTPNNIFTSEMPjdeYnAgMApXDcvCB6507LViaQ2g");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-2xl font-bold text-white">Tops</h3> 
+<div class="mt-2 h-1 w-16 bg-primary"></div>
+<button onclick="window.location.href='http://127.0.0.1:5500/mens%20top.html'">View Men's Tops</button>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="aspect-square w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4Yir3AV0EvfPkOt77dzAL5CQ4-kPZWx8dcLb7VEJSTDGzt9Z1cpxdPV6Nt5qYEHo4GM1yjBmw4_dc-mZh3TR57lbMCJ5-sSPpSWtnQ9ZWm9AcN7rPYUAXifxd7cBFuSnTp11G9hfYjNPeYm3ViGqto65JoYNoct7hpFpn57NUgfNTmC1MRXHjKLZ9Akg72cVAGTnS0zF86PG-uXECc4jOoT9_S2UcqZH5Dzmnq5rjuB3FIo6JCYeY2y9zd7ig4VDHkexmqxpMzA");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-2xl font-bold text-white">Bottoms</h3>
+<div class="mt-2 h-1 w-16 bg-primary"></div>
+<button onclick="window.location.href='http://127.0.0.1:5500/mens%20bottom.html'">View Men's Bottoms</button>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="aspect-square w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGE0MXJiKibR1B87nGgD0QIHY7rptRP1mDWXJV7blQVVLqHhRJXW_mFONnNBJnnOoyjiXp81wSiXgJPfMY_m_IP2YJVfqp5ij85y5PEyRuhKjUomFLloQSxB1SxK-z8l1CsJSVXzQJ1bN8x06tNS_-zSSlHEGt9QQ-aHFGowcmNx7MzO62An1ZMS8wm2eI_eQwIeBgEHUNBGlCEFqNjfJ3UbYZ5KzCXIongtJ9I8iiBWQnnVH1YvYNSimnkhPhAaj0nM1iz-lOJg");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-2xl font-bold text-white">Footwear</h3>
+<div class="mt-2 h-1 w-16 bg-primary"></div>
+<button onclick="window.location.href='http://127.0.0.1:5500/mens%20footwear.html'">View Men's Footwears</button>
+</div>
+</a>
+<a class="group relative block overflow-hidden rounded-xl" href="#">
+<div class="aspect-square w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnuweV7EKSsir_tflkWDaqmA8Qe6PHFnzPsngapnjOk09UFR800_x2yKXH7Am1fy4PbGDmu3KN3rl2EyIUB2TtuX0QQggZYesbiZtiNCHljYMlRGSDQkBzNqO15rYxVosj3LbjdcJJDl3RfT8KPhDqE6lGf-81qG6DtnqK1_Ju4KzBDqF5F0W64kqw8poK6hoDj8VRP2hqd3vmVuqQHWSyzDPIIlNY1mXozVXnESaXjLFVKT9xRTiy1Yxkoo4mwWOn_5LUYtQ1ag");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-2xl font-bold text-white">Innerwear</h3>
+<div class="mt-2 h-1 w-16 bg-primary"></div>
+<button onclick="window.location.href='http://127.0.0.1:5500/mens%20innerwears.html'">View Men's Innerwear</button>
+</div>
+</a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

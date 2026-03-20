@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cycling</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              "display": ["Lexend"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-neutral-800 dark:text-neutral-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-primary/20 dark:border-primary/30 px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4">
+<svg class="h-6 w-6 text-primary" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12 2L21 8.5V21.5H12V2zM12 2H3V15.5L12 21.5V2z" fill-rule="evenodd" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+<h2 class="text-xl font-bold text-neutral-900 dark:text-white">Birla Retails</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">New Arrivals</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Featured</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Men</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Women</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Sale</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<input class="form-input w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg bg-background-light dark:bg-background-dark border border-primary/20 dark:border-primary/30 h-10 placeholder:text-neutral-500 dark:placeholder:text-neutral-400 px-4 pl-10 text-sm font-normal focus:ring-primary focus:border-primary" placeholder="Search" type="search" value=""/>
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 text-neutral-500 dark:text-neutral-400">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary/10 dark:bg-primary/20 text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"></path>
+</svg>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary/10 dark:bg-primary/20 text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path>
+</svg>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCEqBpJ12tOSu9znBU0L3wOB5-3DdOfLiNX_TzN-BtIMp_1xRL_sdsyuVX2m_7gMQP0lSnRZu-xwbgCjh-x2poVzhh8Eg5RLTD92v3kve025WSFFGkTrm4oBmIsbQ2yP1F9azA3Aq5nElP17DtGdrnM8lm--IIW0MxnYPkEe3jcwbzUxV0pRt8wb0KjGy3gvXvcuruZ8VjadgX3LO2XToO643PadQ8yxLJnHY7eV09xgTTM1a7RJ-nKEkencBMM6NA6E_1yLc6unw");'></div>
+</div>
+</header>
+<main class="flex-1">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+<div class="flex items-center gap-2 text-sm font-medium">
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-primary" href="#">Sports</a>
+<span class="text-neutral-400 dark:text-neutral-500">/</span>
+<span class="text-neutral-900 dark:text-white">Cycling</span>
+</div>
+<h1 class="mt-4 text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">Cycling</h1>
+<div class="mt-8 flex flex-wrap gap-2">
+<button class="rounded bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">Road Bikes</button>
+<button class="rounded bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">Mountain Bikes</button>
+<button class="rounded bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">Helmets</button>
+<button class="rounded bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">Apparel</button>
+<button class="rounded bg-primary/10 dark:bg-primary/20 px-4 py-2 text-sm font-medium text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">Accessories</button>
+</div>
+<div class="mt-8 flex items-center justify-between">
+<p class="text-sm font-medium text-neutral-600 dark:text-neutral-400">120 items</p>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 dark:bg-primary/20 text-neutral-800 dark:text-neutral-200 hover:bg-primary/20 dark:hover:bg-primary/30">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg"><path d="M230.6,49.53A15.81,15.81,0,0,0,216,40H40A16,16,0,0,0,28.19,66.76l.08.09L96,139.17V216a16,16,0,0,0,24.87,13.32l32-21.34A16,16,0,0,0,160,194.66V139.17l67.74-72.32.08-.09A15.8,15.8,0,0,0,230.6,49.53ZM40,56h0Zm108.34,72.28A15.92,15.92,0,0,0,144,139.17v55.49L112,216V139.17a15.92,15.92,0,0,0-4.32-10.94L40,56H216Z"></path></svg>
+</button>
+<button class="flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,48,88H208a8,8,0,0,1,5.66,13.66Z"></path></svg>
+<span>Sort</span>
+</button>
+</div>
+</div>
+<div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5hJFMcmS9aUDPKSd7iucIEv8OHqEErPNRJhe7QraRwY2IK4kXB83c1FwNWqDSDn8vNpQ4P9uuS4aQuTpJouJTz6v8eYd-uGYZFB4MWJPeegcdocSRQFh2LV4oxWTf2IGaK0FME5Ht09FNAhZHUmxgrJaUsEgH4itfNRZBIejvQ8zqcliE7HZwGJkeCSC8WNt0NKjqZ13QWxLXBoQE_VGzXr60PpXhOdhdoPzr-z2iouAYBJULxQQqN1aoCkyMQRZm0DNfqObdXA"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Road Bike - Endurance
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Carbon frame, Shimano 105</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$1,200</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjrv0lXADl-0cT8mTDo-2qEP4DL8biC59bG_TSWHgLYfa356dF4EevWg9LmKFNgiHrDAIuoGNqu5Hqa50yuTCySPKMCmxwnwQuSi3jZp4NPBmVHvgNTTGkSYZ0W-lF5J3TLOtc1m67Q9A7xGIKBa9fiQlWOHk4bk7eIQm3mnRDLqefh492yJcPAuyfWP2xGK7OwKC-EtEvw8gDFJ2aTUdGHY_gBDiTxwVY21h0rCxYXv-69yEr1DwbZJD8JU4vdzxiZmcldTnM5w"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Mountain Bike - Trail
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Full suspension, 29-inch wheels</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$2,500</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-uHAnBCiF6lLvk67a5N-RvjKudZH716PHfa_iUCVk3jEMDzgN39vY5O2wQa-IJeYMhotBIDzZmNvByLNNNBiQB0cBNZXm4Zk11MlkGjtRSuswbgGS52rPc095r-IgHPzbcFJ_5dCSL2LFd368uHv1kpL-hkAywHKRPXEkiaBbdzK_QJXXl2N_IzJ4Jqu27t9pt69H7ocvAdlAHR1YAAfQJBrdkJo-EWLLpOPfuyPHDCZlwdKX6mI6WXvjmHIf1p1sFwEumm1OIQ"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Cycling Helmet - Aero
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Lightweight, MIPS technology</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$150</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeNrJXXx6o9qj45fHZ_V6QwOgB8EfYppCd0_2wpAVqtHiYkvPHVOZKWYvCruh1mrS7fbi2n_LwVXcchF--nwsDMyaY3HzxjK7NgWHrrPKsVYEZPcqKtrUHnI3eHOLWXBM8i0wAL8EbY9ZFFqT2WarD_uKW8aUytp_Y_TJi5SuHawHtwIMac1SdL_Ou1ADR1DvqG9Z7BdfQ8D5o5I8h3x-DmRt9Q6YFOqK5xy7dpxDgg9qqORLJKbaZtOP8EJtiB4Y1jxtOSZvZmQ"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Cycling Jersey - Performance
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Breathable, moisture-wicking</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$85</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMzAEZCe-AOhocuQWJd6zv_ftS1dClgCu94FppQDzvY_p35TOqGluJ1syxywoVil_QHGNo109MvCenxbRXLP8IgIHX-vAqSCI2SMMFJFxTNcoRflsC9quFLdQir7Pgcm5FaNKK-3PC6IoxGq8xk_MEgTNUsuXgFcEtmqQj2vCX94lZH2ttu8HbqGnCNq4Y81bbGYYEBu3rDHc78LRa9dsIEpCdZnW2w-GsF8HvOxzjQ86fGrm6-Y8j1EDkj_Nm9i834f1A1cgZ0A"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Cycling Gloves - Full Finger
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Gel padding, touchscreen compatible</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$40</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNLyBJ1LfvlZcIRGtFbS1lbPvpMN-3KTtUVg_FoML_5MIIpObAmIEznisyFEiMsHXExEs83xQ0iaGiw1ng3o6DUebS2AZ8ajRUYCWvw6P2X8f9haHZLPkbhQsdRFxoKudKR56kUbQijD0XDI4ks3mHALmFBYRRjt6Uqnsn5LzbU7l0yq3KAG5iJN6oZIOa7Eq6wZtUMKJxK4GmIh3EoNQuaSsW7Q3lSpKDZAmJJonqIeLUABrICFGwHFuTJi3T1W_kZMLtzJIfHA"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Cycling Shoes - Road
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">Stiff sole, Boa closure system</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$180</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtnXB2zNKbWuX7iLGKr_KGbbdia_Hd2KhJy3yZxjmGp3XI1dEMwom0zHmiwZknmZ2PztgvMdYkJqIAFfkfpo5BAGMOA68GTcNmS0wIZhUB54S4zuF7XwdnGMZ2E4LQtGonMdrZbhCWfS2x3grC8dRQr8xfuv7XC4gvwnVemjy0fhf9vsJtz-JmD-NkvP6iWYXObnMKPkn29GkZpoa6MqCWzWNEAnJc5ygC1atOcyG7lp_vVRfeN4JtTDZ1FU4TvTtvdDEDc7ez1g"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Cycling Backpack - Hydration
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">10L capacity, water bladder</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$95</p>
+</div>
+</div>
+<div class="group relative">
+<div class="aspect-h-1 aspect-w-1 w-full overflow-hidden rounded-lg bg-neutral-200 xl:aspect-h-8 xl:aspect-w-7">
+<img class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpGqn5wQ_ohWvQqnKPJSCUtfb7QPUB9lMKT27ZmoRaLjK9jG1xR4kdm43bNF4dS1lRQ1Dvecm3yCRA59_Y0CwHuBChat1HpjcRucaWEQmLIvGqMcKPgih0jGpmQ4SIx9ighGfkK-AeETarQA-ruzRhURi89vyKALJ3wKa1Ditqbys8UeqtmJVmtah38w_ND11jrbWMaHsxLWSUT8uPK0-yHjSTRP1BWUIXBxME_E8RXqb4G1hF4COm4XmuS-8oFCJxdTeNM--pmA"/>
+</div>
+<div class="mt-4 flex justify-between">
+<div>
+<h3 class="text-sm text-neutral-800 dark:text-neutral-200">
+<a href="#">
+<span aria-hidden="true" class="absolute inset-0"></span>
+                      Cycling Sunglasses - Polarized
+                    </a>
+</h3>
+<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">UV protection, interchangeable</p>
+</div>
+<p class="text-sm font-medium text-neutral-900 dark:text-white">$65</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-primary/20 dark:border-primary/30">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+<div class="flex flex-col items-center gap-6">
+<div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+<a class="text-sm font-normal text-neutral-600 dark:text-neutral-400 hover:text-primary" href="#">About</a>
+<a class="text-sm font-normal text-neutral-600 dark:text-neutral-400 hover:text-primary" href="#">Support</a>
+<a class="text-sm font-normal text-neutral-600 dark:text-neutral-400 hover:text-primary" href="#">Shipping &amp; Returns</a>
+<a class="text-sm font-normal text-neutral-600 dark:text-neutral-400 hover:text-primary" href="#">Privacy Policy</a>
+</div>
+<div class="flex justify-center gap-6">
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-primary" href="#">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg"><path d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"></path></svg>
+</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-primary" href="#">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path></svg>
+</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-primary" href="#">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path></svg>
+</a>
+</div>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">© 2025 Birla Enterprises. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
